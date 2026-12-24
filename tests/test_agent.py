@@ -96,6 +96,24 @@ def test_two_actions_in_one_reply_are_confirmed_one_by_one(start, bank):
     assert [r["status"] for r in bank.rows("SELECT status FROM debit_cards WHERE customer_id='kj93a7b2e1' ORDER BY card_id")] == ["ACTIVE", "FROZEN", "ACTIVE"]
 
 
+def test_agent_cannot_choose_the_delivery_for_the_customer(start, bank):
+    green, card_id = "chk_kj93a7b2e1_2", "dbc_kj93a7b2e1_green"
+    order = lambda d: call("order_replacement_card", account_id=green, reason="stolen", delivery=d, design="CLASSIC")  # noqa: E731
+    s = start(VERIFY_KIM(), call("close_debit_card", card_id=card_id, reason="stolen"), order("RUSH"),
+              call("get_card_order_options", account_id=green), order("STANDARD"), "Standard or expedited?", order("EXPEDITED"), "Ordered.")
+    s.send("Card 9152 was stolen, send a new one with rush delivery")
+    v = s.answer("customer", True)
+    assert v.waiting is None and "did not choose STANDARD" in last_tool(s)["reason"]
+    assert s.send("the faster one please").waiting["action"] == "order_replacement_card"
+
+
+def test_delivery_typed_by_the_customer_is_accepted(start, bank):
+    s = start(VERIFY_KIM(), call("close_debit_card", card_id="dbc_kj93a7b2e1_green", reason="stolen"),
+              call("order_replacement_card", account_id="chk_kj93a7b2e1_2", reason="stolen", delivery="EXPEDITED", design="CLASSIC"))
+    s.send("Card 9152 was stolen. Send a new one, expedited delivery.")
+    assert s.answer("customer", True).waiting["action"] == "order_replacement_card"
+
+
 def test_waiting_approval_survives_a_restart(start, bank, tmp_path):
     with SqliteSaver.from_conn_string(str(tmp_path / "c.db")) as saver:
         s = start(VERIFY_KIM(), FREEZE(), saver=saver)

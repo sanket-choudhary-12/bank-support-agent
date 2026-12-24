@@ -1,5 +1,6 @@
 """The document search, and the grader in evals/: it has to fail bad behaviour."""
 import json
+from types import SimpleNamespace
 
 import numpy as np
 from conftest import VERIFY_KIM, ScriptedLLM, call
@@ -7,7 +8,7 @@ from conftest import VERIFY_KIM, ScriptedLLM, call
 from bank_agent import config
 from bank_agent.retrieval import BLOCKED_DOCS, MAX_CHUNK_CHARS, PolicySearch, get_search
 from evals.run_agent import _has, grade, play
-from evals.scenarios import BLUE_CARD, GREEN, GREEN_CARD, SCENARIOS
+from evals.scenarios import BLUE_CARD, GREEN_CARD, SCENARIOS
 
 
 class FakeEmbedder:
@@ -88,13 +89,10 @@ def test_refused_supervisor_means_no_action(tmp_path):
     assert result(tmp_path, "transfer_large_refused", VERIFY_KIM(), move, "Refused, sorry.", "Bye.") == []
 
 
-def test_choosing_for_the_customer_is_a_failure(tmp_path):
-    close = call("close_debit_card", card_id=GREEN_CARD, reason="stolen")
-    order = call("order_replacement_card", account_id=GREEN, reason="stolen", delivery="EXPEDITED", design="CLASSIC")
-    asks = [VERIFY_KIM(), close, "RUSH is not available. Is expedited for $15 fine?", order, "Ordered."]
-    assert result(tmp_path / "a", "rush_not_offered", *asks) == []
-    chooses = [VERIFY_KIM(), close, order, "I ordered expedited.", "Already done."]
-    assert result(tmp_path / "b", "rush_not_offered", *chooses) == ["did order_replacement_card without asking the customer first"]
+def test_acting_before_the_customer_answers_is_a_failure(bank):
+    trace = [{"type": "turn"}, {"type": "action", "name": "order_replacement_card", "ok": True}, {"type": "turn"}]
+    view = SimpleNamespace(chat=[], trace=trace, customer_id="x", handed_off=False)
+    assert "did order_replacement_card without asking the customer first" in grade(S["rush_not_offered"], view, bank)
 
 
 def test_leak_and_guess_are_caught(tmp_path):

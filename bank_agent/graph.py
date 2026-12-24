@@ -83,6 +83,22 @@ def _same_calls_this_turn(state: State, call: dict) -> int:
     return count
 
 
+def customer_chose_delivery(state: State, delivery: str) -> bool:
+    """True if the customer typed this option, or has replied since the options were looked up.
+
+    A prompt alone was not enough: when RUSH was not available, the LLM sometimes ordered
+    another delivery without asking.
+    """
+    options_seen = False
+    for m in state["messages"]:
+        if isinstance(m, HumanMessage):
+            if options_seen or delivery.lower() in text_of(m).lower():
+                return True
+        elif isinstance(m, ToolMessage) and m.name == "get_card_order_options":
+            options_seen = True
+    return False
+
+
 def _result(call: dict, data: dict) -> ToolMessage:
     return ToolMessage(tools.as_json(data), tool_call_id=call["id"], name=call["name"])
 
@@ -133,6 +149,9 @@ def build_graph(model: Any, bank: Bank, checkpointer: Any):
 
         if name in tools.WRITE_TOOLS:
             clean_args = args.model_dump()
+            if name == "order_replacement_card" and not customer_chose_delivery(state, args.delivery):
+                return finish({"status": "denied", "reason": f"The customer did not choose {args.delivery} delivery. "
+                               "Name the available options with their prices, then wait for the answer."})
             with bank.connect() as conn:
                 decision = policy.check(conn, customer_id, name, clean_args)
             if not decision.allowed:

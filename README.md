@@ -39,6 +39,12 @@ flowchart LR
 
 Vectors and hybrid differ by one question out of 45, too little to pick a winner. The reranker puts the right document higher when it finds it, but takes over a second, so it is off by default.
 
+## What failed, and what I changed
+
+- **A passing test hid a mistake.** A customer asked for rush delivery, which that account does not have. The agent ordered another option without asking. The test only compared the final actions, so it passed. It now also checks what happened before the customer's second message.
+- **A better prompt did not solve it.** With a new instruction, the agent still chose a delivery itself in 2 of 4 runs. Now code refuses the order until the customer has chosen.
+- **Similar product names confuse the search.** "Green checking" sometimes returns the Lime Green and Hunter Green accounts instead of the Green Account. The agent is told to check the product name and search again. This is not fully solved.
+
 ## Design decisions
 
 - **Identity comes from the session.** No tool accepts a customer id, so the LLM cannot ask for another person's data.
