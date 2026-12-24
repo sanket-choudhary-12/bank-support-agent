@@ -87,31 +87,11 @@ class TransferBetweenAccounts(BaseModel):
     amount: float = Field(gt=0, description="Amount in US dollars")
 
 
-class FileDispute(BaseModel):
-    """File a dispute for one debit card payment or ATM withdrawal. Ask the customer for the missing facts first. With duplicate charges, dispute the earliest one."""
-    transaction_id: str
-    category: Literal["unauthorized_transaction", "card_present_fraud", "card_not_present_fraud", "atm_cash_discrepancy",
-                      "duplicate_charge", "incorrect_amount", "goods_services_not_received",
-                      "recurring_charge_after_cancellation"] = Field(
-        description="Fraud in a shop: card_present_fraud. Fraud online or by phone: card_not_present_fraud. unauthorized_transaction only if fraud is not suspected.")
-    statement: str = Field(description="What happened, in the customer's own words")
-    contacted_merchant: bool = Field(description="Did the customer already contact the shop? Ask, do not guess.")
-    pin_shared: bool = Field(description="Did the customer share the PIN with someone? Ask, do not guess.")
-
-
-class RequestFeeRefund(BaseModel):
-    """Ask for a refund of a wrongly charged bank fee. Look at the transactions and the fee policy first. A supervisor decides."""
-    transaction_id: str = Field(description="The transaction id of the fee itself")
-    amount: float = Field(gt=0, description="Amount in US dollars, at most the fee")
-    explanation: str = Field(description="Why the fee is wrong, with the policy rule, for the supervisor")
-
-
 READ_TOOLS = {"search_policies": SearchPolicies, "verify_customer": VerifyCustomer, "get_profile": GetProfile,
               "get_transactions": GetTransactions, "get_card_order_options": GetCardOrderOptions, "transfer_to_human": TransferToHuman}
 WRITE_TOOLS = {"freeze_debit_card": FreezeDebitCard, "unfreeze_debit_card": UnfreezeDebitCard,
                "close_debit_card": CloseDebitCard, "order_replacement_card": OrderReplacementCard,
-               "transfer_between_accounts": TransferBetweenAccounts, "file_dispute": FileDispute,
-               "request_fee_refund": RequestFeeRefund}
+               "transfer_between_accounts": TransferBetweenAccounts}
 ALL_TOOLS = READ_TOOLS | WRITE_TOOLS
 NO_LOGIN_NEEDED = {"search_policies", "verify_customer", "transfer_to_human"}
 

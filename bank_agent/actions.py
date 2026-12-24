@@ -56,22 +56,6 @@ def _apply(conn, customer_id: str, action: str, a: dict, d: policy.Decision) -> 
         _move(conn, a["from_account_id"], -cents, "INTERNAL TRANSFER OUT", "internal_transfer")
         _move(conn, a["to_account_id"], cents, "INTERNAL TRANSFER IN", "internal_transfer")
         return {"moved": dollars(cents)}
-    if action == "file_dispute":
-        dispute_id = _id("dsp")
-        account = conn.execute("SELECT account_id FROM transactions WHERE transaction_id=?", (a["transaction_id"],)).fetchone()[0]
-        conn.execute("INSERT INTO disputes VALUES (?,?,?,?,?,?,?,?,?,?)",
-                     (dispute_id, a["transaction_id"], account, customer_id, a["category"], d.facts["amount_cents"],
-                      a["statement"], int(d.facts["provisional_credit"]), "OPEN", today))
-        return {"dispute_id": dispute_id, "amount": dollars(d.facts["amount_cents"]),
-                "provisional_credit_eligible": d.facts["provisional_credit"],
-                "credit_within_business_days": d.facts["credit_within_business_days"],
-                "next_card_step": d.facts["next_card_step"]}
-    if action == "request_fee_refund":
-        account = conn.execute("SELECT account_id FROM transactions WHERE transaction_id=?", (a["transaction_id"],)).fetchone()[0]
-        _move(conn, account, d.facts["amount_cents"], "FEE REFUND", "refund")
-        conn.execute("INSERT INTO fee_refunds VALUES (?,?,?,?,?,?)",
-                     (_id("rfd"), a["transaction_id"], account, d.facts["amount_cents"], a["explanation"], today))
-        return {"refunded": dollars(d.facts["amount_cents"])}
     raise ValueError(f"Unknown action {action}")
 
 

@@ -30,8 +30,6 @@ def sql(bank, text, *args):
     ("close_debit_card", dict(card_id=BLUE_CARD, reason="stolen")),
     ("order_replacement_card", dict(account_id=BLUE, **ORDER)),
     ("transfer_between_accounts", dict(from_account_id=BLUE, to_account_id="chk_lj82d4f1a9", amount=1)),
-    ("file_dispute", dict(transaction_id="btxn_kj_blue_dcp04", category="incorrect_amount", statement="wrong amount charged", contacted_merchant=True, pin_shared=False)),
-    ("request_fee_refund", dict(transaction_id="btxn_kj18k9l0m1n4", amount=3, explanation="x")),
 ])
 def test_nobody_can_touch_the_data_of_another_customer(bank, action, args):
     assert not check(bank, LIANG, action, **args).allowed
@@ -104,38 +102,6 @@ def test_large_transfer_needs_supervisor_even_if_split(bank):
     assert not check(bank, KIM, "transfer_between_accounts", amount=1999, **args).needs_supervisor
     run(bank, KIM, "transfer_between_accounts", amount=1999, **args)
     assert check(bank, KIM, "transfer_between_accounts", amount=1, **args).needs_supervisor
-
-
-def test_dispute_fraud(bank):
-    r = run(bank, KIM, "file_dispute", transaction_id="btxn_kj_blue_dcp04", category="card_not_present_fraud",
-            statement="I did not buy anything at Amazon", contacted_merchant=False, pin_shared=False)
-    assert r["provisional_credit_eligible"] and r["next_card_step"] == "close_debit_card" and r["amount"] == "$78.99"
-    assert "already exists" in check(bank, KIM, "file_dispute", transaction_id="btxn_kj_blue_dcp04", category="duplicate_charge",
-                                     statement="charged two times", contacted_merchant=True, pin_shared=False).reason
-
-
-def test_shared_pin_gives_no_provisional_credit(bank):
-    d = check(bank, KIM, "file_dispute", transaction_id="btxn_kj_blue_dcp04", category="card_present_fraud",
-              statement="my cousin used the card", contacted_merchant=False, pin_shared=True)
-    assert d.allowed and d.facts["provisional_credit"] is False
-
-
-def test_old_transaction_cannot_be_disputed(bank):
-    sql(bank, "UPDATE transactions SET posted_on='2025-09-01' WHERE transaction_id='btxn_kj_blue_dcp04'")
-    assert "60 days" in check(bank, KIM, "file_dispute", transaction_id="btxn_kj_blue_dcp04", category="duplicate_charge",
-                              statement="charged two times", contacted_merchant=True, pin_shared=False).reason
-
-
-def test_fee_refund_always_needs_a_supervisor(bank):
-    args = dict(transaction_id="btxn_kj18k9l0m1n4", amount=3, explanation="charged twice")
-    assert run(bank, KIM, "request_fee_refund", **args)["status"] == "denied"
-    assert run(bank, KIM, "request_fee_refund", supervisor=True, **args)["refunded"] == "$3.00"
-    assert not check(bank, KIM, "request_fee_refund", **args).allowed  # not a second time
-
-
-def test_refund_only_for_fees_and_not_more_than_the_fee(bank):
-    assert "not a fee" in check(bank, KIM, "request_fee_refund", transaction_id="btxn_kj_blue_dcp04", amount=5, explanation="x").reason
-    assert "at most" in check(bank, KIM, "request_fee_refund", transaction_id="btxn_kj18k9l0m1n4", amount=500, explanation="x").reason
 
 
 def test_same_action_never_runs_twice(bank):

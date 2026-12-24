@@ -25,7 +25,6 @@ LLM_PROVIDER = os.getenv("LLM_PROVIDER", "gemini").strip().lower()
 DEFAULT_MODELS = {
     "gemini": "gemini-3.5-flash-lite",
     "groq": "openai/gpt-oss-120b",
-    "ollama": "qwen3.5:4b",
 }
 LLM_MODEL = os.getenv("LLM_MODEL", "").strip() or DEFAULT_MODELS.get(LLM_PROVIDER, "")
 LLM_RPM = float(os.getenv("LLM_RPM", "10"))  # stay below the free limit per minute

@@ -29,10 +29,7 @@ def build_model(provider: str | None = None, model: str | None = None):
             raise SetupError("GROQ_API_KEY is empty. Get a free key at https://console.groq.com/keys and put it in the .env file.")
         from langchain_groq import ChatGroq
         return ChatGroq(model=model, api_key=key, temperature=0, rate_limiter=limiter, max_retries=3, timeout=60)
-    if provider == "ollama":
-        from langchain_ollama import ChatOllama
-        return ChatOllama(model=model, temperature=0, num_ctx=16384)
-    raise SetupError(f"LLM_PROVIDER is '{provider}'. Use gemini, groq or ollama.")
+    raise SetupError(f"LLM_PROVIDER is '{provider}'. Use gemini or groq.")
 
 
 def explain_error(e: Exception) -> str:
@@ -45,5 +42,5 @@ def explain_error(e: Exception) -> str:
     if "api key" in low or "api_key" in low or "401" in text or "403" in text:
         return "The LLM refused the API key. Check the key in your .env file."
     if "connect" in low:
-        return "Cannot reach the LLM. Check your internet connection, or start Ollama if you use it."
+        return "Cannot reach the LLM. Check your internet connection."
     return f"This step failed: {type(e).__name__}: {text[:300]}"

@@ -23,12 +23,6 @@ CREATE TABLE credit_cards (
 CREATE TABLE transactions (
   transaction_id TEXT PRIMARY KEY, account_id TEXT REFERENCES accounts, posted_on TEXT,
   description TEXT, amount_cents INTEGER, kind TEXT, status TEXT);
-CREATE TABLE disputes (
-  dispute_id TEXT PRIMARY KEY, transaction_id TEXT UNIQUE, account_id TEXT, customer_id TEXT, category TEXT,
-  amount_cents INTEGER, statement TEXT, provisional_credit INTEGER, status TEXT, filed_on TEXT);
-CREATE TABLE fee_refunds (
-  refund_id TEXT PRIMARY KEY, transaction_id TEXT UNIQUE, account_id TEXT, amount_cents INTEGER,
-  explanation TEXT, refunded_on TEXT);
 CREATE TABLE handoffs (
   handoff_id INTEGER PRIMARY KEY AUTOINCREMENT, customer_id TEXT, reason TEXT, summary TEXT, created_at TEXT);
 CREATE TABLE verification_log (

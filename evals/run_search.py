@@ -1,7 +1,7 @@
 """Measures the document search. Free: no LLM is used.
 
-    python -m evals.run_retrieval                 compare all search modes
-    python -m evals.run_retrieval --mode hybrid --misses
+    python -m evals.run_search                 compare all search modes
+    python -m evals.run_search --mode hybrid --misses
 """
 import argparse
 import json
@@ -37,7 +37,7 @@ def main() -> None:
     p.add_argument("--mode", choices=["bm25", "vector", "hybrid", "rerank"])
     p.add_argument("--misses", action="store_true", help="show the questions that failed")
     a = p.parse_args()
-    cases = json.loads((HERE / "retrieval_cases.json").read_text(encoding="utf-8"))
+    cases = json.loads((HERE / "search_cases.json").read_text(encoding="utf-8"))
     search = PolicySearch()
     print(f"{len(cases)} questions, {len(search.chunks)} chunks, top 4 documents\n")
     results = []
@@ -56,7 +56,7 @@ def main() -> None:
             for q, ids in misses:
                 print(f"   MISS {q}\n        got {ids}")
     config.RUNTIME_DIR.mkdir(parents=True, exist_ok=True)
-    (config.RUNTIME_DIR / "retrieval_results.json").write_text(json.dumps(results, indent=2))
+    (config.RUNTIME_DIR / "search_results.json").write_text(json.dumps(results, indent=2))
 
 
 if __name__ == "__main__":

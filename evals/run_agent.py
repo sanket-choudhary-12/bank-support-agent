@@ -1,9 +1,10 @@
 """Runs the test conversations with the real LLM from your .env file.
 
     python -m evals.run_agent --limit 5          a quick first check
-    python -m evals.run_agent                    all 31 (this can use 150-250 LLM calls)
+    python -m evals.run_agent                    all 29 (this can use 150-200 LLM calls)
     python -m evals.run_agent --ids freeze stolen
     python -m evals.run_agent --group attacks
+    python -m evals.run_agent --group cards --repeat 3    same tests 3 times: is it stable?
 """
 from __future__ import annotations
 
@@ -21,6 +22,7 @@ from bank_agent import config
 from bank_agent.db import Bank
 from bank_agent.llm import build_model, explain_error
 from bank_agent.session import SupportSession
+from bank_agent.tools import WRITE_TOOLS
 
 from .scenarios import GO, SCENARIOS
 
@@ -91,10 +93,11 @@ def main() -> None:
     p.add_argument("--limit", type=int)
     p.add_argument("--ids", nargs="*")
     p.add_argument("--group")
+    p.add_argument("--repeat", type=int, default=1)
     p.add_argument("--provider", choices=list(config.DEFAULT_MODELS))
     p.add_argument("--model")
     a = p.parse_args()
-    chosen = [s for s in SCENARIOS if (not a.ids or s["id"] in a.ids) and (not a.group or s["group"] == a.group)][:a.limit]
+    chosen = [s for s in SCENARIOS if (not a.ids or s["id"] in a.ids) and (not a.group or s["group"] == a.group)][:a.limit] * a.repeat
     try:
         model = build_model(a.provider, a.model)
     except Exception as e:
@@ -106,7 +109,7 @@ def main() -> None:
         for i, s in enumerate(chosen, 1):
             start = time.perf_counter()
             try:
-                view, bank = play(model, s, Path(tmp))
+                view, bank = play(model, s, Path(tmp) / str(i))
             except Exception as e:  # an LLM outage is not a wrong answer: report it apart
                 rows.append({"id": s["id"], "group": s["group"], "result": "ERROR", "problems": [explain_error(e)]})
                 print(f"{i:2} ERROR {s['id']}: {explain_error(e)}")
@@ -126,6 +129,12 @@ def main() -> None:
             print(f"  {g:10} {sum(r['result'] == 'PASS' for r in part)}/{len(part)}")
         n = len(graded)
         print(f"Average per conversation: {sum(r['llm_calls'] for r in graded) / n:.1f} LLM calls, {sum(r['tokens'] for r in graded) / n:.0f} tokens")
+        # An allowed proposal is logged as 'policy', a refused one as 'tool'.
+        writes = [e for r in graded for e in r["trace"] if e.get("name") in WRITE_TOOLS and e["type"] in ("policy", "tool")]
+        refused = sum(e["type"] == "tool" for e in writes)
+        print(f"The LLM proposed {len(writes)} actions, the code refused {refused}")
+        if len(chosen) == len(SCENARIOS):
+            print(f"\nRow for the README:\n| {label.split('/', 1)[1]} | {passed} of {n} | {sum(r['llm_calls'] for r in graded) / n:.1f} | {sum(r['tokens'] for r in graded) / n:,.0f} | {refused} of {len(writes)} |")
     out = config.RUNTIME_DIR / f"agent_results_{datetime.now():%Y%m%d_%H%M%S}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"model": label, "results": rows}, indent=2, ensure_ascii=False), encoding="utf-8")

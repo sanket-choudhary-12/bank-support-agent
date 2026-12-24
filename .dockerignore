@@ -3,3 +3,6 @@
 runtime
 .git
 __pycache__
+LEARN.md
+tests
+.github

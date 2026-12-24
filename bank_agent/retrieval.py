@@ -32,8 +32,6 @@ TOOL_NAMES = {
     "freeze_debit_card_3892": "freeze_debit_card", "unfreeze_debit_card_3893": "unfreeze_debit_card",
     "close_debit_card_4721": "close_debit_card", "order_debit_card_5739": "order_replacement_card",
     "transfer_funds_between_bank_accounts_7291": "transfer_between_accounts",
-    "file_debit_card_transaction_dispute_6281": "file_dispute",
-    "apply_checking_account_credit_5829": "request_fee_refund",
     "get_bank_account_transactions_9173": "get_transactions",
 }
 

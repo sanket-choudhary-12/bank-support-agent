@@ -1,12 +1,16 @@
-"""The graph: verification, confirmation, approval, limits and errors."""
+"""The agent graph and the REST API, with a scripted LLM instead of a real one."""
 import json
 
 import pytest
+from conftest import KIM, VERIFY_KIM, ScriptedLLM, call, calls
+from fastapi.testclient import TestClient
 from langchain_core.messages import ToolMessage
+from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.checkpoint.sqlite import SqliteSaver
 
+import api
+from bank_agent import config
 from bank_agent.session import WrongStep
-from .conftest import KIM, VERIFY_KIM, call, calls
 
 FREEZE = lambda: call("freeze_debit_card", card_id="dbc_kj93a7b2e1_blue", reason="misplaced")  # noqa: E731
 BIG = lambda: call("transfer_between_accounts", from_account_id="chk_kj93a7b2e1_2", to_account_id="chk_kj93a7b2e1_1", amount=5000)  # noqa: E731
@@ -139,3 +143,29 @@ def test_old_search_results_are_removed_from_the_context(start):
     during = [m for m in s.llm.seen[1] if isinstance(m, ToolMessage)][0].content
     later = [m for m in s.llm.seen[2] if isinstance(m, ToolMessage)][0].content
     assert "Blue Account" in during and "removed" in later
+
+
+# ---------- REST API ----------
+
+@pytest.fixture
+def client(bank, monkeypatch):
+    move = call("transfer_between_accounts", from_account_id="chk_kj93a7b2e1_2", to_account_id="chk_kj93a7b2e1_1", amount=4000)
+    p = (ScriptedLLM(VERIFY_KIM(), move, "Moved."), bank, InMemorySaver())
+    api.app.dependency_overrides[api.get_parts] = lambda: p
+    monkeypatch.setattr(config, "SUPERVISOR_API_KEY", "secret")
+    yield TestClient(api.app)
+    api.app.dependency_overrides.clear()
+
+
+def test_api_full_flow(client, bank):
+    url = "/sessions/" + client.post("/sessions").json()["session_id"]
+    assert client.post(url + "/messages", json={"text": "move 4000"}).json()["waiting_for"]["who"] == "customer"
+    assert client.post(url + "/messages", json={"text": "hello"}).status_code == 409
+    assert client.post(url + "/confirm", json={"yes": True}).json()["waiting_for"]["who"] == "supervisor"
+    assert client.post(url + "/approve", json={"yes": True}).status_code == 403
+    r = client.post(url + "/approve", json={"yes": True}, headers={"X-Supervisor-Key": "secret"}).json()
+    assert r["chat"][-1]["text"] == "Moved." and len(bank.rows("SELECT * FROM audit_log")) == 1
+
+
+def test_api_unknown_session(client):
+    assert client.get("/sessions/nope").status_code == 404

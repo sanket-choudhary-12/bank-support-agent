@@ -36,11 +36,8 @@ DESIGN_FEES = {
 }
 REPLACEMENTS_PER_YEAR = {"entry": 2, "mid": 3, "premium": 5, "elite": None}
 EXCESS_REPLACEMENT_FEE = {"entry": 2500, "mid": 1500, "premium": None}
-MAX_OPEN_DISPUTES = {"entry": 2, "mid": 3, "premium": 4, "elite": 5}  # DOC 031
 SECURITY_REASONS = {"lost", "stolen", "fraud_suspected"}
 REPLACEMENT_REASONS = {"lost", "stolen", "fraud", "fraud_suspected", "damaged"}
-FRAUD_CATEGORIES = {"unauthorized_transaction", "card_present_fraud", "card_not_present_fraud"}
-CREDIT_CATEGORIES = FRAUD_CATEGORIES | {"atm_cash_discrepancy", "duplicate_charge"}  # DOC 032
 
 
 @dataclass
@@ -88,15 +85,8 @@ def _account(conn, customer_id, account_id):
     return _one(conn, "SELECT * FROM accounts WHERE account_id=? AND customer_id=?", account_id, customer_id)
 
 
-def _transaction(conn, customer_id, transaction_id):
-    return _one(conn, """SELECT t.*, a.product, a.kind AS account_kind, a.status AS account_status, a.opened_on
-                         FROM transactions t JOIN accounts a USING (account_id)
-                         WHERE t.transaction_id=? AND a.customer_id=?""", transaction_id, customer_id)
-
-
 NO_CARD = "This customer has no debit card with that card_id. Look up the cards first."
 NO_ACCOUNT = "This customer has no account with that account_id. Look up the accounts first."
-NO_TX = "This customer has no transaction with that transaction_id. Look up the transactions first."
 
 
 def freeze_debit_card(conn, customer_id, a) -> Decision:
@@ -237,69 +227,8 @@ def transfer_between_accounts(conn, customer_id, a) -> Decision:
                     summary=f"Move {dollars(cents)} from your {src['product']} to your {dst['product']}.")
 
 
-def file_dispute(conn, customer_id, a) -> Decision:
-    src = DOC + "031"
-    tx = _transaction(conn, customer_id, a["transaction_id"])
-    if not tx:
-        return deny(NO_TX)
-    if tx["amount_cents"] > -100:
-        return deny("Only a payment or withdrawal of at least $1.00 can be disputed.", src)
-    if tx["kind"] not in ("debit_card_purchase", "atm_withdrawal"):
-        return deny("Only debit card payments and ATM withdrawals can be disputed here. A wrong fee is a fee refund. For anything else, offer a human agent.", src)
-    if _days_since(tx["posted_on"]) > 60:
-        return deny("The transaction is more than 60 days old. Offer a human agent.", src)
-    if tx["account_status"] != "OPEN":
-        return deny("The account is not open.", src)
-    if not _one(conn, "SELECT 1 FROM debit_cards WHERE account_id=?", tx["account_id"]):
-        return deny("There is no debit card linked to this account. Offer a human agent.", src)
-    if _one(conn, "SELECT 1 FROM disputes WHERE transaction_id=?", tx["transaction_id"]):
-        return deny("A dispute for this transaction already exists.", src)
-    tier = TIERS.get(tx["product"])
-    if not tier:
-        return deny("The dispute limit for this account type is not documented. Offer a human agent.", src)
-    n = _one(conn, "SELECT COUNT(*) n FROM disputes WHERE account_id=? AND status='OPEN'", tx["account_id"])["n"]
-    if n >= MAX_OPEN_DISPUTES[tier]:
-        return deny(f"This account already has the maximum of {n} open disputes.", src)
-    category = a["category"]
-    if len(a["statement"].strip()) < 10:
-        return deny("Ask the customer to describe in one or two sentences what happened.", DOC + "032")
-    new_account = _days_since(tx["opened_on"]) < 30
-    credit = (category in CREDIT_CATEGORIES and a["pin_shared"] is False
-              and (category in FRAUD_CATEGORIES or a["contacted_merchant"])
-              and not (new_account and category == "card_not_present_fraud"))
-    next_step = ("close_debit_card" if category in ("card_present_fraud", "card_not_present_fraud")
-                 else "freeze_debit_card" if category == "unauthorized_transaction" else "none")
-    amount = -tx["amount_cents"]
-    return Decision(True, source=src,
-                    facts={"amount_cents": amount, "provisional_credit": credit, "next_card_step": next_step,
-                           "credit_within_business_days": (20 if new_account else 10) if credit else None},
-                    summary=f"File a dispute for {dollars(amount)}: {tx['description']} on {tx['posted_on']} ({category.replace('_', ' ')}).")
-
-
-def request_fee_refund(conn, customer_id, a) -> Decision:
-    src = DOC + "017"
-    tx = _transaction(conn, customer_id, a["transaction_id"])
-    if not tx:
-        return deny(NO_TX)
-    if tx["account_kind"] != "checking":
-        return deny("Fee refunds are only possible on checking accounts.", src)
-    if "fee" not in tx["kind"] or tx["amount_cents"] >= 0:
-        return deny("This transaction is not a fee. Only wrongly charged fees can be refunded this way.", src)
-    if _one(conn, "SELECT 1 FROM fee_refunds WHERE transaction_id=?", tx["transaction_id"]):
-        return deny("This fee was already refunded.", src)
-    last = _one(conn, "SELECT MAX(refunded_on) d FROM fee_refunds WHERE account_id=?", tx["account_id"])["d"]
-    if last and _days_since(last) < 14:
-        return deny("This account already received a credit in the last 14 days.", src)
-    cents = to_cents(a["amount"])
-    if not 0 < cents <= -tx["amount_cents"]:
-        return deny(f"The refund must be more than zero and at most the fee itself ({dollars(-tx['amount_cents'])}).", src)
-    # Judging if a fee was wrong needs a human eye, so a supervisor always approves.
-    return Decision(True, source=src, facts={"amount_cents": cents}, needs_supervisor=True,
-                    summary=f"Request a refund of {dollars(cents)} for: {tx['description']} on {tx['posted_on']}.")
-
-
 RULES = {f.__name__: f for f in (freeze_debit_card, unfreeze_debit_card, close_debit_card, order_replacement_card,
-                                 transfer_between_accounts, file_dispute, request_fee_refund)}
+                                 transfer_between_accounts)}
 
 
 def check(conn, customer_id: str, action: str, args: dict) -> Decision:
