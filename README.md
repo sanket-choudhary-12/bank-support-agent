@@ -26,7 +26,9 @@ flowchart LR
 
 | Model | Passed | LLM calls per chat | Tokens per chat | Actions refused by code |
 |---|---|---|---|---|
-| gemini-3.5-flash-lite | to be measured | | | |
+| gemini-3.5-flash-lite | 29 of 29 | 3.6 | 8,016 | 2 of 15 |
+
+This is one run on 24 December 2026. Earlier versions scored 28 and 27, and I fixed the agent using these same conversations, so new conversations will probably score lower. LLM answers also vary between runs.
 
 **Document search:** 45 questions in everyday words. Is a right document in the top 4?
 
