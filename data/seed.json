@@ -1,0 +1,3413 @@
+{
+ "customers": [
+  {
+   "name": "Mia Smith",
+   "user_id": "123",
+   "address": "742 Maple Street, Austin, TX 78701",
+   "email": "mia.smith8574@gmail.com",
+   "phone_number": "512-555-0147",
+   "date_of_birth": "03/15/1992"
+  },
+  {
+   "name": "Ayan Wang",
+   "user_id": "125",
+   "address": "2793 Frum Street, Nashville, TN",
+   "email": "ayan.wang@gmail.com",
+   "phone_number": "920-029-2039",
+   "date_of_birth": "02/23/1998"
+  },
+  {
+   "name": "Kenji Tanaka",
+   "user_id": "6680a37184",
+   "address": "1847 Cherry Blossom Lane, Seattle, WA 98101",
+   "email": "kenji.tanaka@outlook.com",
+   "phone_number": "206-555-0293",
+   "date_of_birth": "07/22/1985"
+  },
+  {
+   "name": "Priya Sharma",
+   "user_id": "af0581dcbf",
+   "address": "562 Riverside Drive, Chicago, IL 60611",
+   "email": "sparkle_queen_99@yahoo.com",
+   "phone_number": "312-555-0481",
+   "date_of_birth": "11/03/1990"
+  },
+  {
+   "name": "Oluwaseun Adeyemi",
+   "user_id": "86e92f639e",
+   "address": "2201 Peachtree Road NE, Atlanta, GA 30309",
+   "email": "oadeyemi@gmail.com",
+   "phone_number": "404-555-0672",
+   "date_of_birth": "02/14/1988"
+  },
+  {
+   "name": "Maria Elena Rodríguez",
+   "user_id": "d97fb90fe8",
+   "address": "4455 Mission Street, San Francisco, CA 94112",
+   "email": "sunflower_dreams2024@hotmail.com",
+   "phone_number": "415-555-0158",
+   "date_of_birth": "09/28/1995"
+  },
+  {
+   "name": "Wei Chen",
+   "user_id": "76ad9cc60e",
+   "address": "88 Harbor View Court, Boston, MA 02110",
+   "email": "wei.chen.boston@gmail.com",
+   "phone_number": "617-555-0834",
+   "date_of_birth": "04/17/1979"
+  },
+  {
+   "name": "Fatima Al-Hassan",
+   "user_id": "890389b165",
+   "address": "1923 Oak Park Boulevard, Detroit, MI 48226",
+   "email": "coffeelover_fati@protonmail.com",
+   "phone_number": "313-555-0246",
+   "date_of_birth": "12/05/1993"
+  },
+  {
+   "name": "Dmitri Volkov",
+   "user_id": "d2e5bc4124",
+   "address": "7712 Brighton Beach Ave, Brooklyn, NY 11235",
+   "email": "dvolkov77@gmail.com",
+   "phone_number": "718-555-0519",
+   "date_of_birth": "06/30/1982"
+  },
+  {
+   "name": "Amara Okonkwo",
+   "user_id": "755bcb4d5d",
+   "address": "305 Magnolia Street, Houston, TX 77002",
+   "email": "dancing_star_amara@icloud.com",
+   "phone_number": "713-555-0963",
+   "date_of_birth": "08/11/1997"
+  },
+  {
+   "name": "Sofia Papadopoulos",
+   "user_id": "584f9c5d00",
+   "address": "1456 Astoria Boulevard, Queens, NY 11102",
+   "email": "sofia.p@outlook.com",
+   "phone_number": "347-555-0387",
+   "date_of_birth": "01/25/1986"
+  },
+  {
+   "name": "Yuki Nakamura",
+   "user_id": "224959b99e",
+   "address": "3421 Sakura Avenue, Portland, OR 97205",
+   "email": "yuki.nakamura@simba.com",
+   "phone_number": "503-555-0842",
+   "date_of_birth": "05/12/1991"
+  },
+  {
+   "name": "Isabella Fernandez",
+   "user_id": "f9bf8de0be",
+   "address": "742 Sunset Boulevard, Miami, FL 33101",
+   "email": "bella_fernandez92@yahoo.com",
+   "phone_number": "305-555-0729",
+   "date_of_birth": "12/19/1992"
+  },
+  {
+   "name": "Kwame Asante",
+   "user_id": "01f21c9970",
+   "address": "4532 Magnolia Lane, Philadelphia, PA 19103",
+   "email": "midnight_runner_42@gmail.com",
+   "phone_number": "215-555-0267",
+   "date_of_birth": "11/22/1983"
+  },
+  {
+   "name": "Emily Thompson",
+   "user_id": "4db6fc36e8",
+   "address": "892 Willow Creek Road, Charlotte, NC 28202",
+   "email": "pancake_enthusiast@outlook.com",
+   "phone_number": "704-555-0183",
+   "date_of_birth": "08/15/1990"
+  },
+  {
+   "name": "Claire Dubois",
+   "user_id": "a6a7d745b2",
+   "address": "1723 Santana Ave, Charleston, WV 25301",
+   "email": "jazzy_cat_lady@yahoo.com",
+   "phone_number": "504-555-0847",
+   "date_of_birth": "06/03/1993"
+  },
+  {
+   "name": "Bei Chen",
+   "user_id": "601e851551",
+   "address": "2890 Pacific Boulevard, Cupertino, CA 95014",
+   "email": "noodle_wizard_88@hotmail.com",
+   "phone_number": "408-555-0932",
+   "date_of_birth": "10/18/1988"
+  },
+  {
+   "name": "Liu Xiaoming",
+   "user_id": "3d91a520be",
+   "address": "1456 University Avenue, Irvine, CA 92612",
+   "email": "pixel_dragon2000@gmail.com",
+   "phone_number": "949-555-0418",
+   "date_of_birth": "04/09/1996"
+  },
+  {
+   "name": "Zhang Mei",
+   "user_id": "5e4c1a83b0",
+   "address": "3178 Harbor View Drive, San Diego, CA 92101",
+   "email": "meimeimeimei@icloud.com",
+   "phone_number": "619-555-0756",
+   "date_of_birth": "01/24/1991"
+  },
+  {
+   "name": "Alex Riviera",
+   "user_id": "126",
+   "address": "24 Beacon Street, Boston, MA, 02114",
+   "email": "alex_alex@gmail.com",
+   "phone_number": "930-102-1332",
+   "date_of_birth": "09/21/1996"
+  },
+  {
+   "name": "Margot Bellamy",
+   "user_id": "c7d8e9f0a1",
+   "address": "2847 Lavender Lane, Denver, CO 80202",
+   "email": "margot.bellamy@gmail.com",
+   "phone_number": "303-555-0419",
+   "date_of_birth": "07/18/1989"
+  },
+  {
+   "name": "Valentina Kostopoulos",
+   "user_id": "e3f4a5b6c7",
+   "address": "1847 Aegean Drive, Tampa, FL 33606",
+   "email": "valentina.k@protonmail.com",
+   "phone_number": "813-555-0294",
+   "date_of_birth": "03/22/1987"
+  },
+  {
+   "name": "Marcus Chen-Ramirez",
+   "user_id": "h1i2j3k4l5",
+   "address": "3892 Sunset Ridge Dr, Phoenix, AZ 85004",
+   "email": "marcus.cr@outlook.com",
+   "phone_number": "602-555-0831",
+   "date_of_birth": "10/08/1989"
+  },
+  {
+   "name": "Daniel Park-Hernandez",
+   "user_id": "e9d195fe8e",
+   "address": "7245 Mountain View Way, Scottsdale, AZ 85250",
+   "email": "daniel.ph@outlook.com",
+   "phone_number": "480-555-0917",
+   "date_of_birth": "05/12/1991"
+  },
+  {
+   "name": "Roberto Delgado",
+   "user_id": "b5e8f2a1c9",
+   "address": "4521 Saguaro Drive, Mesa, AZ 85201",
+   "email": "roberto.delgado@delgadolandscaping.com",
+   "phone_number": "480-555-0634",
+   "date_of_birth": "03/18/1986"
+  },
+  {
+   "name": "Marcus Thompson",
+   "user_id": "a8c4e2f7b3",
+   "address": "2847 Riverside Drive, Austin, TX 78704",
+   "email": "marcus.thompson@gmail.com",
+   "phone_number": "512-555-0293",
+   "date_of_birth": "06/15/1994"
+  },
+  {
+   "name": "Jordan Mitchell",
+   "user_id": "jm60a8b9c2",
+   "address": "4521 Mountain View Drive, Denver, CO 80202",
+   "email": "jordan.mitchell@outlook.com",
+   "phone_number": "303-555-0847",
+   "date_of_birth": "08/22/1989"
+  },
+  {
+   "name": "Jordan Chen",
+   "user_id": "jc61f7a8d2",
+   "address": "4521 Pine Street, Seattle, WA 98101",
+   "email": "jordan.chen@consulting.io",
+   "phone_number": "206-555-0847",
+   "date_of_birth": "03/15/1988"
+  },
+  {
+   "name": "Morgan Mitchell",
+   "user_id": "mm61b4c8d3",
+   "address": "7832 Aspen Ridge Lane, Denver, CO 80210",
+   "email": "morgan.mitchell@gmail.com",
+   "phone_number": "303-555-0912",
+   "date_of_birth": "04/18/1990"
+  },
+  {
+   "name": "Taylor Brooks",
+   "user_id": "tb58a3c9d2",
+   "address": "2156 Hawthorne Boulevard, Portland, OR 97214",
+   "email": "taylor.brooks@gmail.com",
+   "phone_number": "503-555-0847",
+   "date_of_birth": "09/12/1993"
+  },
+  {
+   "name": "Casey Rivera",
+   "user_id": "cr59b4d8e3",
+   "address": "4521 South Congress Ave, Austin, TX 78745",
+   "email": "casey.rivera@gmail.com",
+   "phone_number": "512-555-0293",
+   "date_of_birth": "03/22/1997"
+  },
+  {
+   "name": "Jordan Lee",
+   "user_id": "jl72b4e9d1",
+   "address": "1847 Pearl Street, Denver, CO 80203",
+   "email": "jordan.lee@gmail.com",
+   "phone_number": "303-555-0472",
+   "date_of_birth": "05/22/1990",
+   "rho_bank_plus_subscription": true
+  },
+  {
+   "name": "Riley Parker",
+   "user_id": "rp65a7b3c4",
+   "address": "3847 Burnside Street, Portland, OR 97214",
+   "email": "riley.parker@gmail.com",
+   "phone_number": "503-555-0293",
+   "date_of_birth": "07/19/1991"
+  },
+  {
+   "name": "Yumi Tanaka",
+   "user_id": "yt71c9e4f2",
+   "address": "2847 Willamette Street, Portland, OR 97202",
+   "email": "yumi.tanaka@aurora.io",
+   "phone_number": "503-555-0741",
+   "date_of_birth": "08/23/1990"
+  },
+  {
+   "name": "Liang Jinhai",
+   "user_id": "lj82d4f1a9",
+   "address": "1420 Lake Shore Drive, Chicago, IL 60610",
+   "email": "jinhai.liang@techventures.com",
+   "phone_number": "312-555-0847",
+   "date_of_birth": "04/12/2002"
+  },
+  {
+   "name": "Kim Junho",
+   "user_id": "kj93a7b2e1",
+   "address": "5847 Wilshire Boulevard, Los Angeles, CA 90036",
+   "email": "junho.kim@gmail.com",
+   "phone_number": "213-555-0392",
+   "date_of_birth": "09/14/1994"
+  },
+  {
+   "name": "Ahmad Razali bin Mohd Yusof",
+   "user_id": "ar72c5d8e3",
+   "address": "1245 Pioneer Road, Denver, CO 80203",
+   "email": "ahmad.razali@gmail.com",
+   "phone_number": "303-555-0821",
+   "date_of_birth": "06/15/1989"
+  },
+  {
+   "name": "Marco Vitiello",
+   "user_id": "mv93f8a7b2",
+   "address": "2847 South Lamar Boulevard, Austin, TX 78704",
+   "email": "marco.vitiello@gmail.com",
+   "phone_number": "512-555-0847",
+   "date_of_birth": "08/22/1993"
+  },
+  {
+   "name": "Anastasia Volkov",
+   "user_id": "av96d4e7f1",
+   "address": "1847 Pacific Heights Avenue, San Francisco, CA 94115",
+   "email": "anastasia.volkov@globaltech.com",
+   "phone_number": "415-555-2983",
+   "date_of_birth": "03/14/1996"
+  }
+ ],
+ "accounts": [
+  {
+   "account_id": "01",
+   "user_id": "123",
+   "class": "checking",
+   "level": "Blue Account",
+   "date_opened": "11/08/2025",
+   "status": "OPEN",
+   "current_holdings": "0"
+  },
+  {
+   "account_id": "02",
+   "user_id": "123",
+   "class": "saving",
+   "level": "Bronze Account",
+   "date_opened": "11/08/2025",
+   "status": "OPEN",
+   "current_holdings": "129.02"
+  },
+  {
+   "account_id": "03",
+   "user_id": "125",
+   "class": "checking",
+   "level": "Green Account",
+   "date_opened": "09/02/2023",
+   "status": "OPEN",
+   "current_holdings": "3400"
+  },
+  {
+   "account_id": "04",
+   "user_id": "125",
+   "class": "saving",
+   "level": "Silver Account",
+   "date_opened": "09/02/2023",
+   "status": "OPEN",
+   "current_holdings": "900"
+  },
+  {
+   "account_id": "05",
+   "user_id": "224959b99e",
+   "class": "checking",
+   "level": "Green Account",
+   "date_opened": "11/10/2022",
+   "status": "OPEN",
+   "current_holdings": "2850.00"
+  },
+  {
+   "account_id": "06",
+   "user_id": "c7d8e9f0a1",
+   "class": "checking",
+   "level": "Blue Account",
+   "date_opened": "03/10/2024",
+   "status": "OPEN",
+   "current_holdings": "4250.00"
+  },
+  {
+   "account_id": "07",
+   "user_id": "e3f4a5b6c7",
+   "class": "checking",
+   "level": "Green Account",
+   "date_opened": "01/15/2024",
+   "status": "OPEN",
+   "current_holdings": "3650.00"
+  },
+  {
+   "account_id": "08",
+   "user_id": "h1i2j3k4l5",
+   "class": "checking",
+   "level": "Green Account",
+   "date_opened": "02/01/2024",
+   "status": "OPEN",
+   "current_holdings": "50.00"
+  },
+  {
+   "account_id": "chk_e9d195fe8e",
+   "user_id": "e9d195fe8e",
+   "class": "checking",
+   "level": "Blue Account",
+   "date_opened": "11/15/2024",
+   "status": "OPEN",
+   "current_holdings": "8500.00"
+  },
+  {
+   "account_id": "chk_b5e8f2a1c9",
+   "user_id": "b5e8f2a1c9",
+   "class": "checking",
+   "level": "Green Account",
+   "date_opened": "09/10/2023",
+   "status": "OPEN",
+   "current_holdings": "6500.00"
+  },
+  {
+   "account_id": "biz_chk_b5e8f2a1c9",
+   "user_id": "b5e8f2a1c9",
+   "class": "business_checking",
+   "level": "Navy Blue",
+   "date_opened": "08/01/2025",
+   "status": "OPEN",
+   "current_holdings": "3200.00"
+  },
+  {
+   "account_id": "chk_yt71c9e4f2",
+   "user_id": "yt71c9e4f2",
+   "class": "checking",
+   "level": "Green Account",
+   "date_opened": "03/15/2022",
+   "status": "OPEN",
+   "current_holdings": "3150.00"
+  },
+  {
+   "account_id": "biz_chk_yt71c9e4f2",
+   "user_id": "yt71c9e4f2",
+   "class": "business_checking",
+   "level": "Cobalt Blue",
+   "date_opened": "09/15/2025",
+   "status": "OPEN",
+   "current_holdings": "12500.00"
+  },
+  {
+   "account_id": "58d57780cc15e32d",
+   "user_id": "jm60a8b9c2",
+   "class": "checking",
+   "level": "Green Account",
+   "date_opened": "07/17/2025",
+   "status": "OPEN",
+   "current_holdings": "0.00"
+  },
+  {
+   "account_id": "38a2c5f77504be6c",
+   "user_id": "jm60a8b9c2",
+   "class": "checking",
+   "level": "Blue Account",
+   "date_opened": "11/04/2025",
+   "status": "OPEN",
+   "current_holdings": "1500.00"
+  },
+  {
+   "account_id": "61a8b7c6d5e4f321",
+   "user_id": "jc61f7a8d2",
+   "class": "checking",
+   "level": "Evergreen Account",
+   "date_opened": "03/15/2025",
+   "status": "OPEN",
+   "current_holdings": "3500.00"
+  },
+  {
+   "account_id": "61b2c3d4e5f6a789",
+   "user_id": "jc61f7a8d2",
+   "class": "checking",
+   "level": "Light Blue Account",
+   "date_opened": "11/02/2025",
+   "status": "OPEN",
+   "current_holdings": "600.00"
+  },
+  {
+   "account_id": "61c9d8e7f6a5b432",
+   "user_id": "jc61f7a8d2",
+   "class": "saving",
+   "level": "Bronze Account",
+   "date_opened": "01/10/2024",
+   "status": "OPEN",
+   "current_holdings": "150.00"
+  },
+  {
+   "account_id": "61d4e5f6a7b8c901",
+   "user_id": "mm61b4c8d3",
+   "class": "checking",
+   "level": "Green Account",
+   "date_opened": "10/01/2025",
+   "status": "OPEN",
+   "current_holdings": "0.00"
+  },
+  {
+   "account_id": "61e5f6a7b8c9d012",
+   "user_id": "mm61b4c8d3",
+   "class": "checking",
+   "level": "Silver Account",
+   "date_opened": "11/04/2025",
+   "status": "OPEN",
+   "current_holdings": "1500.00"
+  },
+  {
+   "account_id": "chk_tb58a3c9d2",
+   "user_id": "tb58a3c9d2",
+   "class": "checking",
+   "level": "Light Blue Account",
+   "date_opened": "11/01/2024",
+   "status": "OPEN",
+   "current_holdings": "2500.00"
+  },
+  {
+   "account_id": "chk_cr59b4d8e3",
+   "user_id": "cr59b4d8e3",
+   "class": "checking",
+   "level": "Light Blue Account",
+   "date_opened": "11/15/2024",
+   "status": "OPEN",
+   "current_holdings": "1200.00"
+  },
+  {
+   "account_id": "chk_jl72b4e9d1",
+   "user_id": "jl72b4e9d1",
+   "class": "checking",
+   "level": "Light Blue Account",
+   "date_opened": "11/01/2024",
+   "status": "OPEN",
+   "current_holdings": "3500.00"
+  },
+  {
+   "account_id": "chk_rp65a7b3c4",
+   "user_id": "rp65a7b3c4",
+   "class": "checking",
+   "level": "Light Blue Account",
+   "date_opened": "11/01/2024",
+   "status": "OPEN",
+   "current_holdings": "0.00"
+  },
+  {
+   "account_id": "chk_lj82d4f1a9",
+   "user_id": "lj82d4f1a9",
+   "class": "checking",
+   "level": "Bluest Account",
+   "date_opened": "03/15/2024",
+   "status": "OPEN",
+   "current_holdings": "127450.00"
+  },
+  {
+   "account_id": "chk_538bfb9cba",
+   "user_id": "lj82d4f1a9",
+   "class": "checking",
+   "level": "Light Green Account",
+   "date_opened": "06/01/2018",
+   "status": "OPEN",
+   "current_holdings": "1847.50"
+  },
+  {
+   "account_id": "chk_kj93a7b2e1_1",
+   "user_id": "kj93a7b2e1",
+   "class": "checking",
+   "level": "Blue Account",
+   "date_opened": "01/15/2025",
+   "status": "OPEN",
+   "current_holdings": "5200.00"
+  },
+  {
+   "account_id": "chk_kj93a7b2e1_2",
+   "user_id": "kj93a7b2e1",
+   "class": "checking",
+   "level": "Green Account",
+   "date_opened": "03/22/2025",
+   "status": "OPEN",
+   "current_holdings": "12750.00"
+  },
+  {
+   "account_id": "chk_kj93a7b2e1_3",
+   "user_id": "kj93a7b2e1",
+   "class": "checking",
+   "level": "Light Green Account",
+   "date_opened": "08/10/2025",
+   "status": "OPEN",
+   "current_holdings": "890.50"
+  },
+  {
+   "account_id": "chk_ar72c5d8e3_1",
+   "user_id": "ar72c5d8e3",
+   "class": "checking",
+   "level": "Purple Account",
+   "date_opened": "02/15/2024",
+   "status": "OPEN",
+   "current_holdings": "4500.00"
+  },
+  {
+   "account_id": "chk_ar72c5d8e3_2",
+   "user_id": "ar72c5d8e3",
+   "class": "checking",
+   "level": "Light Blue Account",
+   "date_opened": "05/20/2024",
+   "status": "OPEN",
+   "current_holdings": "7250.00"
+  },
+  {
+   "account_id": "chk_ar72c5d8e3_3",
+   "user_id": "ar72c5d8e3",
+   "class": "checking",
+   "level": "Dark Green Account",
+   "date_opened": "08/05/2024",
+   "status": "OPEN",
+   "current_holdings": "2100.00"
+  },
+  {
+   "account_id": "chk_ar72c5d8e3_4",
+   "user_id": "ar72c5d8e3",
+   "class": "checking",
+   "level": "Evergreen Account",
+   "date_opened": "10/12/2024",
+   "status": "OPEN",
+   "current_holdings": "15800.00"
+  }
+ ],
+ "debit_cards": [
+  {
+   "card_id": "dbc_lj82d4f1a9_bluest",
+   "account_id": "chk_lj82d4f1a9",
+   "user_id": "lj82d4f1a9",
+   "cardholder_name": "LIANG JINHAI",
+   "last_4_digits": "4821",
+   "status": "ACTIVE",
+   "issue_date": "03/20/2024",
+   "expiration_date": "03/31/2028",
+   "issue_reason": "new_account"
+  },
+  {
+   "card_id": "dbc_538bfb9cba",
+   "account_id": "chk_538bfb9cba",
+   "user_id": "lj82d4f1a9",
+   "cardholder_name": "LIANG JINHAI",
+   "last_4_digits": "7293",
+   "status": "ACTIVE",
+   "issue_date": "06/15/2018",
+   "expiration_date": "06/30/2026",
+   "issue_reason": "expired"
+  },
+  {
+   "card_id": "dbc_kj93a7b2e1_blue",
+   "account_id": "chk_kj93a7b2e1_1",
+   "user_id": "kj93a7b2e1",
+   "cardholder_name": "KIM JUNHO",
+   "last_4_digits": "3847",
+   "status": "ACTIVE",
+   "issue_date": "01/20/2025",
+   "expiration_date": "01/31/2029",
+   "issue_reason": "new_account"
+  },
+  {
+   "card_id": "dbc_kj93a7b2e1_green",
+   "account_id": "chk_kj93a7b2e1_2",
+   "user_id": "kj93a7b2e1",
+   "cardholder_name": "KIM JUNHO",
+   "last_4_digits": "9152",
+   "status": "ACTIVE",
+   "issue_date": "03/25/2025",
+   "expiration_date": "03/31/2029",
+   "issue_reason": "lost"
+  },
+  {
+   "card_id": "dbc_kj93a7b2e1_lightgreen",
+   "account_id": "chk_kj93a7b2e1_3",
+   "user_id": "kj93a7b2e1",
+   "cardholder_name": "KIM JUNHO",
+   "last_4_digits": "6473",
+   "status": "ACTIVE",
+   "issue_date": "08/15/2025",
+   "expiration_date": "08/31/2029",
+   "issue_reason": "damaged"
+  },
+  {
+   "card_id": "dbc_7a3f9c2b1e",
+   "account_id": "03",
+   "user_id": "125",
+   "cardholder_name": "AYAN WANG",
+   "last_4_digits": "2847",
+   "status": "PENDING",
+   "issue_date": "01/05/2026",
+   "expiration_date": "01/31/2030",
+   "issue_reason": "new_account"
+  },
+  {
+   "card_id": "dbc_4e8d2a6f9c",
+   "account_id": "05",
+   "user_id": "224959b99e",
+   "cardholder_name": "YUKI NAKAMURA",
+   "last_4_digits": "8765",
+   "status": "PENDING",
+   "issue_date": "01/05/2026",
+   "expiration_date": "01/31/2030",
+   "issue_reason": "stolen"
+  },
+  {
+   "card_id": "dbc_9b1c5d7e3a",
+   "account_id": "06",
+   "user_id": "c7d8e9f0a1",
+   "cardholder_name": "MARGOT BELLAMY",
+   "last_4_digits": "5291",
+   "status": "PENDING",
+   "issue_date": "01/05/2026",
+   "expiration_date": "01/31/2030",
+   "issue_reason": "expired"
+  }
+ ],
+ "credit_cards": [
+  {
+   "account_id": "cc_lj82d4f1a9_silver",
+   "user_id": "lj82d4f1a9",
+   "card_type": "Silver Rewards Card",
+   "status": "ACTIVE",
+   "date_of_account_open": "05/20/2024",
+   "current_balance": "$842.15",
+   "reward_points": "2156 points"
+  },
+  {
+   "account_id": "cc_76ad9cc60e_gold",
+   "user_id": "76ad9cc60e",
+   "card_type": "Gold Rewards Card",
+   "date_of_account_open": "09/15/2024",
+   "current_balance": "$127.43",
+   "reward_points": "318 points"
+  },
+  {
+   "account_id": "cc_6680a37184_silver",
+   "user_id": "6680a37184",
+   "card_type": "Silver Rewards Card",
+   "date_of_account_open": "03/22/2024",
+   "current_balance": "$1,038.52",
+   "reward_points": "3240 points"
+  },
+  {
+   "account_id": "cc_890389b165_crypto",
+   "user_id": "890389b165",
+   "card_type": "Crypto-Cash Back",
+   "date_of_account_open": "06/10/2024",
+   "current_balance": "$1,389.98",
+   "reward_points": "2631 points"
+  },
+  {
+   "account_id": "cc_890389b165_bplat",
+   "user_id": "890389b165",
+   "card_type": "Business Platinum Rewards Card",
+   "date_of_account_open": "02/28/2024",
+   "current_balance": "$4,212.70",
+   "reward_points": "14223 points"
+  },
+  {
+   "account_id": "cc_890389b165_silver",
+   "user_id": "890389b165",
+   "card_type": "Silver Rewards Card",
+   "date_of_account_open": "04/15/2024",
+   "current_balance": "$1,173.27",
+   "reward_points": "4928 points"
+  },
+  {
+   "account_id": "cc_890389b165_eco",
+   "user_id": "890389b165",
+   "card_type": "EcoCard",
+   "date_of_account_open": "07/01/2024",
+   "current_balance": "$927.36",
+   "reward_points": "1994 points"
+  },
+  {
+   "account_id": "cc_af0581dcbf_gold",
+   "user_id": "af0581dcbf",
+   "card_type": "Gold Rewards Card",
+   "date_of_account_open": "01/18/2024",
+   "current_balance": "$2,278.54",
+   "reward_points": "7021 points"
+  },
+  {
+   "account_id": "cc_af0581dcbf_eco",
+   "user_id": "af0581dcbf",
+   "card_type": "EcoCard",
+   "date_of_account_open": "05/30/2024",
+   "current_balance": "$1,615.39",
+   "reward_points": "4839 points"
+  },
+  {
+   "account_id": "cc_d2e5bc4124_bbronze",
+   "user_id": "d2e5bc4124",
+   "card_type": "Business Bronze Rewards Card",
+   "date_of_account_open": "08/12/2024",
+   "current_balance": "$1,702.24",
+   "reward_points": "1504 points"
+  },
+  {
+   "account_id": "cc_d2e5bc4124_eco",
+   "user_id": "d2e5bc4124",
+   "card_type": "EcoCard",
+   "date_of_account_open": "09/05/2024",
+   "current_balance": "$1,589.46",
+   "reward_points": "3181 points"
+  },
+  {
+   "account_id": "cc_755bcb4d5d_bsilver",
+   "user_id": "755bcb4d5d",
+   "card_type": "Business Silver Rewards Card",
+   "date_of_account_open": "02/13/2025",
+   "current_balance": "$3,105.12",
+   "reward_points": "37848 points"
+  },
+  {
+   "account_id": "cc_755bcb4d5d_silver",
+   "user_id": "755bcb4d5d",
+   "card_type": "Silver Rewards Card",
+   "date_of_account_open": "01/20/2025",
+   "current_balance": "$2,465.79",
+   "reward_points": "9875 points"
+  },
+  {
+   "account_id": "cc_224959b99e_plat",
+   "user_id": "224959b99e",
+   "card_type": "Platinum Rewards Card",
+   "date_of_account_open": "11/10/2022",
+   "current_balance": "$75.00",
+   "reward_points": "0 points"
+  },
+  {
+   "account_id": "cc_224959b99e_bsilver",
+   "user_id": "224959b99e",
+   "card_type": "Business Silver Rewards Card",
+   "date_of_account_open": "03/15/2023",
+   "current_balance": "$125.00",
+   "reward_points": "4500 points"
+  },
+  {
+   "account_id": "cc_584f9c5d00_gold",
+   "user_id": "584f9c5d00",
+   "card_type": "Gold Rewards Card",
+   "date_of_account_open": "03/20/2023",
+   "current_balance": "$0.00",
+   "credit_limit": "$5000.00",
+   "reward_points": "8,200 points"
+  },
+  {
+   "account_id": "cc_f9bf8de0be_diamond",
+   "user_id": "f9bf8de0be",
+   "card_type": "Diamond Elite Card",
+   "date_of_account_open": "03/15/2024",
+   "current_balance": "$8,724.36",
+   "reward_points": "43620 points"
+  },
+  {
+   "account_id": "cc_f9bf8de0be_bplat",
+   "user_id": "f9bf8de0be",
+   "card_type": "Business Platinum Rewards Card",
+   "date_of_account_open": "05/22/2024",
+   "current_balance": "$6,531.50",
+   "reward_points": "28602 points"
+  },
+  {
+   "account_id": "cc_f9bf8de0be_bsilver",
+   "user_id": "f9bf8de0be",
+   "card_type": "Business Silver Rewards Card",
+   "date_of_account_open": "06/10/2024",
+   "current_balance": "$4,520.73",
+   "reward_points": "38521 points"
+  },
+  {
+   "account_id": "cc_f9bf8de0be_eco",
+   "user_id": "f9bf8de0be",
+   "card_type": "EcoCard",
+   "date_of_account_open": "08/01/2024",
+   "current_balance": "$2,234.57",
+   "reward_points": "8973 points"
+  },
+  {
+   "account_id": "cc_5e4c1a83b0_bronze",
+   "user_id": "5e4c1a83b0",
+   "card_type": "Bronze Rewards Card",
+   "date_of_account_open": "05/10/2023",
+   "current_balance": "$2,847.53",
+   "reward_points": "5692 points"
+  },
+  {
+   "account_id": "cc_01f21c9970_gold",
+   "user_id": "01f21c9970",
+   "card_type": "Gold Rewards Card",
+   "date_of_account_open": "06/15/2024",
+   "current_balance": "$4,426.24",
+   "reward_points": "11046 points"
+  },
+  {
+   "account_id": "cc_01f21c9970_bgold",
+   "user_id": "01f21c9970",
+   "card_type": "Business Gold Rewards Card",
+   "date_of_account_open": "09/01/2024",
+   "current_balance": "$4,435.81",
+   "reward_points": "4782 points"
+  },
+  {
+   "account_id": "cc_a6a7d745b2_gold",
+   "user_id": "a6a7d745b2",
+   "card_type": "Gold Rewards Card",
+   "date_of_account_open": "03/15/2024",
+   "current_balance": "$1,134.26",
+   "reward_points": "2847 points"
+  },
+  {
+   "account_id": "cc_a6a7d745b2_crypto",
+   "user_id": "a6a7d745b2",
+   "card_type": "Crypto-Cash Back",
+   "date_of_account_open": "04/22/2024",
+   "current_balance": "$1,674.77",
+   "reward_points": "3892 points"
+  },
+  {
+   "account_id": "cc_a6a7d745b2_eco",
+   "user_id": "a6a7d745b2",
+   "card_type": "EcoCard",
+   "date_of_account_open": "05/10/2024",
+   "current_balance": "$625.22",
+   "reward_points": "1567 points"
+  },
+  {
+   "account_id": "cc_a6a7d745b2_bgold",
+   "user_id": "a6a7d745b2",
+   "card_type": "Business Gold Rewards Card",
+   "date_of_account_open": "06/01/2024",
+   "current_balance": "$2,692.72",
+   "reward_points": "5124 points"
+  },
+  {
+   "account_id": "cc_c7d8e9f0a1_szoom",
+   "user_id": "c7d8e9f0a1",
+   "card_type": "Silver Zoom Card",
+   "date_of_account_open": "03/15/2024",
+   "current_balance": "$0.00",
+   "reward_points": "3450 points"
+  },
+  {
+   "account_id": "cc_c7d8e9f0a1_plat",
+   "user_id": "c7d8e9f0a1",
+   "card_type": "Platinum Rewards Card",
+   "date_of_account_open": "06/20/2024",
+   "current_balance": "$0.00",
+   "reward_points": "8920 points"
+  },
+  {
+   "account_id": "cc_e3f4a5b6c7_green",
+   "user_id": "e3f4a5b6c7",
+   "card_type": "Green Rewards Card",
+   "date_of_account_open": "02/15/2024",
+   "current_balance": "$0.00",
+   "reward_points": "4520 points"
+  },
+  {
+   "account_id": "cc_e3f4a5b6c7_eco",
+   "user_id": "e3f4a5b6c7",
+   "card_type": "EcoCard",
+   "date_of_account_open": "04/10/2024",
+   "current_balance": "$0.00",
+   "reward_points": "2890 points"
+  },
+  {
+   "account_id": "cc_e3f4a5b6c7_gold",
+   "user_id": "e3f4a5b6c7",
+   "card_type": "Gold Rewards Card",
+   "date_of_account_open": "06/22/2024",
+   "current_balance": "$175.00",
+   "reward_points": "6750 points"
+  },
+  {
+   "account_id": "cc_e3f4a5b6c7_crypto",
+   "user_id": "e3f4a5b6c7",
+   "card_type": "Crypto-Cash Back",
+   "date_of_account_open": "08/05/2024",
+   "current_balance": "$0.00",
+   "reward_points": "3420 points"
+  },
+  {
+   "account_id": "cc_h1i2j3k4l5_green",
+   "user_id": "h1i2j3k4l5",
+   "card_type": "Green Rewards Card",
+   "date_of_account_open": "03/01/2024",
+   "current_balance": "$0.00",
+   "reward_points": "2150 points"
+  },
+  {
+   "account_id": "cc_h1i2j3k4l5_eco",
+   "user_id": "h1i2j3k4l5",
+   "card_type": "EcoCard",
+   "date_of_account_open": "04/15/2024",
+   "current_balance": "$0.00",
+   "reward_points": "1890 points"
+  },
+  {
+   "account_id": "cc_h1i2j3k4l5_gold",
+   "user_id": "h1i2j3k4l5",
+   "card_type": "Gold Rewards Card",
+   "date_of_account_open": "05/20/2024",
+   "current_balance": "$175.00",
+   "reward_points": "4280 points"
+  },
+  {
+   "account_id": "cc_h1i2j3k4l5_crypto",
+   "user_id": "h1i2j3k4l5",
+   "card_type": "Crypto-Cash Back",
+   "date_of_account_open": "07/10/2024",
+   "current_balance": "$0.00",
+   "reward_points": "2750 points"
+  },
+  {
+   "account_id": "cc_e9d195fe8e_silver",
+   "user_id": "e9d195fe8e",
+   "card_type": "Silver Rewards Card",
+   "date_of_account_open": "11/15/2024",
+   "current_balance": "$4,500.00",
+   "credit_limit": "$15,000.00",
+   "reward_points": "12847 points",
+   "account_status": "ACTIVE",
+   "past_due_amount": "$0.00"
+  }
+ ],
+ "transactions": [
+  {
+   "transaction_id": "btxn_bd30d42f67a2",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/01/2025",
+   "description": "ATM WITHDRAWAL - CHASE BANK #4521 CHICAGO IL",
+   "amount": -50.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_f2be68150770",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/02/2025",
+   "description": "EVERYONEPAY - RECEIVED FROM DAD",
+   "amount": 200.0,
+   "type": "everyonepay",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_fb4593a15b05",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/03/2025",
+   "description": "ATM WITHDRAWAL - BANK OF AMERICA #8765 CHICAGO IL",
+   "amount": -75.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_6174b483e0a6",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/04/2025",
+   "description": "DEBIT CARD PURCHASE - SPOTIFY USA",
+   "amount": -10.99,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_0deab708e1ec",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/05/2025",
+   "description": "ATM WITHDRAWAL - WELLS FARGO #2341 EVANSTON IL",
+   "amount": -100.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_c34cac8dd786",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/05/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -1.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_c2bd648fbad9",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/06/2025",
+   "description": "DEBIT CARD PURCHASE - CHIPOTLE #2847",
+   "amount": -14.25,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_8c0fb72829a6",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/07/2025",
+   "description": "ATM WITHDRAWAL - PNC BANK #6789 SKOKIE IL",
+   "amount": -60.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ed1a4500b8e2",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/08/2025",
+   "description": "MOBILE DEPOSIT - BIRTHDAY CHECK",
+   "amount": 100.0,
+   "type": "mobile_deposit",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_8c58b19a3628",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/09/2025",
+   "description": "ATM WITHDRAWAL - CITIBANK #1357 CHICAGO IL",
+   "amount": -80.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_8b28949d2bde",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/10/2025",
+   "description": "DEBIT CARD PURCHASE - TARGET #1521",
+   "amount": -47.82,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_08349984dfd8",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/11/2025",
+   "description": "ATM WITHDRAWAL - US BANK #2468 OAK PARK IL",
+   "amount": -40.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ecb58d7474a2",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/11/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -1.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_c5753cc28335",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/12/2025",
+   "description": "EVERYONEPAY - RECEIVED FROM MOM",
+   "amount": 150.0,
+   "type": "everyonepay",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_6b5865d861a7",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/13/2025",
+   "description": "ATM WITHDRAWAL - HSBC LONDON UK",
+   "amount": -80.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_e00b60651fca",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/13/2025",
+   "description": "FOREIGN ATM FEE - TIER 3 (ABOVE $300)",
+   "amount": -5.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_848e959639a7",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/14/2025",
+   "description": "DEBIT CARD PURCHASE - UBER TRIP",
+   "amount": -23.45,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_b1576a6388be",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/15/2025",
+   "description": "ATM WITHDRAWAL - SANTANDER MADRID ES",
+   "amount": -200.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_49c0c0b3b8c1",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/15/2025",
+   "description": "FOREIGN ATM FEE - 2% OF WITHDRAWAL (MIN $3.00)",
+   "amount": -4.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_3eb5a3bf4417",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/16/2025",
+   "description": "DEBIT CARD PURCHASE - STARBUCKS #8742",
+   "amount": -7.85,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ae7091f30da4",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/17/2025",
+   "description": "ATM WITHDRAWAL - DEUTSCHE BANK BERLIN DE",
+   "amount": -350.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_5fea5d23ebd6",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/17/2025",
+   "description": "FOREIGN ATM FEE - TIER 3 (ABOVE $300)",
+   "amount": -5.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_9a768757d627",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/18/2025",
+   "description": "ACH TRANSFER IN - PART TIME JOB DEPOSIT",
+   "amount": 425.0,
+   "type": "ach_transfer_in",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_adf5fa031aa4",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/19/2025",
+   "description": "ATM WITHDRAWAL - BNP PARIBAS PARIS FR",
+   "amount": -100.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_b663067c09fe",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/19/2025",
+   "description": "FOREIGN ATM FEE - TIER 1 (UP TO $100)",
+   "amount": -2.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_5516fd3b4f9c",
+   "account_id": "chk_538bfb9cba",
+   "date": "11/20/2025",
+   "description": "DEBIT CARD PURCHASE - NINTENDO ESHOP",
+   "amount": -59.99,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_01",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/01/2025",
+   "description": "DIRECT DEPOSIT - PETRONAS PAYROLL",
+   "amount": 7500.0,
+   "type": "direct_deposit",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_02",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/02/2025",
+   "description": "ATM WITHDRAWAL - RHO-BANK #4521 DENVER CO",
+   "amount": -200.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_03",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/03/2025",
+   "description": "ATM WITHDRAWAL - RHO-BANK #8734 AURORA CO",
+   "amount": -300.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_03f_err",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/03/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_04",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/04/2025",
+   "description": "ATM WITHDRAWAL - RHO-BANK #2156 BOULDER CO",
+   "amount": -150.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_05",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/05/2025",
+   "description": "ATM WITHDRAWAL - CHASE BANK #3892 DENVER CO",
+   "amount": -100.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_05f",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/05/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_05r",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/05/2025",
+   "description": "ATM FEE REBATE",
+   "amount": 2.5,
+   "type": "fee_rebate",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_06",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/06/2025",
+   "description": "ATM WITHDRAWAL - WELLS FARGO #1247 DENVER CO",
+   "amount": -250.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_06f",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/06/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_06r",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/06/2025",
+   "description": "ATM FEE REBATE",
+   "amount": 2.5,
+   "type": "fee_rebate",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_07",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/07/2025",
+   "description": "ATM WITHDRAWAL - BARCLAYS BANK LONDON UK",
+   "amount": -400.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_07f_err",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/07/2025",
+   "description": "FOREIGN ATM FEE - 2%",
+   "amount": -8.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_08",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/08/2025",
+   "description": "ATM WITHDRAWAL - HSBC HONG KONG HK",
+   "amount": -600.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_09",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/09/2025",
+   "description": "ATM WITHDRAWAL - MAYBANK KUALA LUMPUR MY",
+   "amount": -350.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_09f_err",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/09/2025",
+   "description": "FOREIGN ATM FEE - 3%",
+   "amount": -10.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_10",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/10/2025",
+   "description": "ATM WITHDRAWAL - UOB SINGAPORE SG",
+   "amount": -500.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_11",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/11/2025",
+   "description": "ATM WITHDRAWAL - BANK OF AMERICA #5621 LAKEWOOD CO",
+   "amount": -175.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_11f",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/11/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -3.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_12",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/12/2025",
+   "description": "ATM WITHDRAWAL - US BANK #7834 DENVER CO",
+   "amount": -225.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_12f",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/12/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_12r",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/12/2025",
+   "description": "ATM FEE REBATE",
+   "amount": 2.5,
+   "type": "fee_rebate",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_13",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/13/2025",
+   "description": "ATM WITHDRAWAL - DEUTSCHE BANK FRANKFURT DE",
+   "amount": -450.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_14",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/14/2025",
+   "description": "ATM WITHDRAWAL - RHO-BANK #9012 DENVER CO",
+   "amount": -400.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_15",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/15/2025",
+   "description": "ATM WITHDRAWAL - PNC BANK #4521 DENVER CO",
+   "amount": -300.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_15f",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/15/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_15f_dup",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/15/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_15r",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/15/2025",
+   "description": "ATM FEE REBATE",
+   "amount": 2.5,
+   "type": "fee_rebate",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_16",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/16/2025",
+   "description": "ATM WITHDRAWAL - TD BANK #6234 DENVER CO",
+   "amount": -275.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_16f",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/16/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_16r",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/16/2025",
+   "description": "ATM FEE REBATE",
+   "amount": 2.5,
+   "type": "fee_rebate",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_17",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/17/2025",
+   "description": "ATM WITHDRAWAL - BNP PARIBAS PARIS FR",
+   "amount": -550.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_purple_18",
+   "account_id": "chk_ar72c5d8e3_1",
+   "date": "11/18/2025",
+   "description": "ATM WITHDRAWAL - CIMB BANK PENANG MY",
+   "amount": -200.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_01",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/01/2025",
+   "description": "DIRECT DEPOSIT - PETRONAS PAYROLL",
+   "amount": 5500.0,
+   "type": "direct_deposit",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_02",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/02/2025",
+   "description": "ATM WITHDRAWAL - RHO-BANK #4521 DENVER CO",
+   "amount": -150.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_03",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/03/2025",
+   "description": "ATM WITHDRAWAL - RHO-BANK #8734 AURORA CO",
+   "amount": -200.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_03f_err",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/03/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_04",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/04/2025",
+   "description": "ATM WITHDRAWAL - RHO-BANK #2156 BOULDER CO",
+   "amount": -100.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_05",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/05/2025",
+   "description": "ATM WITHDRAWAL - CHASE BANK #3892 DENVER CO",
+   "amount": -120.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_05f_err",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/05/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_06",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/06/2025",
+   "description": "ATM WITHDRAWAL - WELLS FARGO #1247 DENVER CO",
+   "amount": -180.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_06f",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/06/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_07",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/07/2025",
+   "description": "ATM WITHDRAWAL - BANK OF AMERICA #5621 LAKEWOOD CO",
+   "amount": -200.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_07f",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/07/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_08",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/08/2025",
+   "description": "ATM WITHDRAWAL - BARCLAYS BANK LONDON UK",
+   "amount": -300.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_08f_err",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/08/2025",
+   "description": "FOREIGN ATM FEE",
+   "amount": -4.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_09",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/09/2025",
+   "description": "ATM WITHDRAWAL - HSBC HONG KONG HK",
+   "amount": -400.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_09f",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/09/2025",
+   "description": "FOREIGN ATM FEE",
+   "amount": -4.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_10",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/10/2025",
+   "description": "ATM WITHDRAWAL - PNC BANK #4521 DENVER CO",
+   "amount": -150.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_11",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/11/2025",
+   "description": "ATM WITHDRAWAL - MAYBANK KUALA LUMPUR MY",
+   "amount": -250.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_11f",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/11/2025",
+   "description": "FOREIGN ATM FEE",
+   "amount": -4.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_12",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/12/2025",
+   "description": "ATM WITHDRAWAL - TD BANK #6234 DENVER CO",
+   "amount": -175.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_12f",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/12/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_13",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/13/2025",
+   "description": "ATM WITHDRAWAL - UOB SINGAPORE SG",
+   "amount": -350.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_13f",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/13/2025",
+   "description": "FOREIGN ATM FEE",
+   "amount": -5.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_14",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/14/2025",
+   "description": "ATM WITHDRAWAL - US BANK #7834 DENVER CO",
+   "amount": -225.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_14f",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/14/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_15",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/15/2025",
+   "description": "ATM WITHDRAWAL - CIMB BANK PENANG MY",
+   "amount": -180.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_15f",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/15/2025",
+   "description": "FOREIGN ATM FEE",
+   "amount": -4.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_16",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/16/2025",
+   "description": "ATM WITHDRAWAL - CITIBANK #8901 DENVER CO",
+   "amount": -300.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_16f",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/16/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_17",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/17/2025",
+   "description": "ATM WITHDRAWAL - BNP PARIBAS PARIS FR",
+   "amount": -500.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_lb_17f",
+   "account_id": "chk_ar72c5d8e3_2",
+   "date": "11/17/2025",
+   "description": "FOREIGN ATM FEE",
+   "amount": -4.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_01",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/01/2025",
+   "description": "DIRECT DEPOSIT - STUDENT LOAN DISBURSEMENT",
+   "amount": 3500.0,
+   "type": "direct_deposit",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_02",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/02/2025",
+   "description": "ATM WITHDRAWAL - RHO-BANK #4521 DENVER CO",
+   "amount": -100.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_02f_err",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/02/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -1.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_03",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/03/2025",
+   "description": "ATM WITHDRAWAL - RHO-BANK #8734 AURORA CO",
+   "amount": -80.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_04",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/04/2025",
+   "description": "ATM WITHDRAWAL - RHO-BANK #2156 BOULDER CO",
+   "amount": -60.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_05",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/05/2025",
+   "description": "ATM WITHDRAWAL - CHASE BANK #3892 DENVER CO",
+   "amount": -50.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_05f",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/05/2025",
+   "description": "NON-RHO ATM FEE - 1%",
+   "amount": -0.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_06",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/06/2025",
+   "description": "ATM WITHDRAWAL - WELLS FARGO #1247 DENVER CO",
+   "amount": -150.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_06f",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/06/2025",
+   "description": "NON-RHO ATM FEE - 1% (MIN $1.50)",
+   "amount": -1.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_07",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/07/2025",
+   "description": "ATM WITHDRAWAL - BANK OF AMERICA #5621 LAKEWOOD CO",
+   "amount": -200.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_07f",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/07/2025",
+   "description": "NON-RHO ATM FEE - 2%",
+   "amount": -4.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_08",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/08/2025",
+   "description": "ATM WITHDRAWAL - PNC BANK #4521 DENVER CO",
+   "amount": -300.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_08f",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/08/2025",
+   "description": "NON-RHO ATM FEE - 1% (MIN $1.50)",
+   "amount": -3.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_09",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/09/2025",
+   "description": "ATM WITHDRAWAL - MAYBANK KUALA LUMPUR MY",
+   "amount": -80.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_09f",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/09/2025",
+   "description": "FOREIGN ATM FEE - 2.5% (MAX $6.00)",
+   "amount": -2.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_10",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/10/2025",
+   "description": "ATM WITHDRAWAL - CIMB BANK PENANG MY",
+   "amount": -160.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_10f",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/10/2025",
+   "description": "FOREIGN ATM FEE - 2.5% (MAX $6.00)",
+   "amount": -4.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_11",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/11/2025",
+   "description": "ATM WITHDRAWAL - UOB SINGAPORE SG",
+   "amount": -250.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_11f",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/11/2025",
+   "description": "FOREIGN ATM FEE - 2.5% (MAX $6.00)",
+   "amount": -6.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_12",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/12/2025",
+   "description": "ATM WITHDRAWAL - HSBC HONG KONG HK",
+   "amount": -400.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_12f",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/12/2025",
+   "description": "FOREIGN ATM FEE - 2.5%",
+   "amount": -10.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_13",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/13/2025",
+   "description": "ATM WITHDRAWAL - TD BANK #6234 DENVER CO",
+   "amount": -175.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_14",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/14/2025",
+   "description": "ATM WITHDRAWAL - US BANK #7834 DENVER CO",
+   "amount": -125.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_14f",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/14/2025",
+   "description": "NON-RHO ATM FEE - 1% (MIN $1.50)",
+   "amount": -1.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_15",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/15/2025",
+   "description": "ATM WITHDRAWAL - BARCLAYS BANK LONDON UK",
+   "amount": -300.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_15f",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/15/2025",
+   "description": "FOREIGN ATM FEE - 2.5% (MAX $6.00)",
+   "amount": -6.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_16",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/16/2025",
+   "description": "ATM WITHDRAWAL - RHO-BANK #9012 DENVER CO",
+   "amount": -200.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_17",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/17/2025",
+   "description": "ATM WITHDRAWAL - CITIBANK #8901 DENVER CO",
+   "amount": -225.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_dg_17f",
+   "account_id": "chk_ar72c5d8e3_3",
+   "date": "11/17/2025",
+   "description": "NON-RHO ATM FEE - 1% (MIN $1.50)",
+   "amount": -2.25,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_01",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/01/2025",
+   "description": "DIRECT DEPOSIT - GREEN ENERGY CORP PAYROLL",
+   "amount": 6000.0,
+   "type": "direct_deposit",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_02",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/02/2025",
+   "description": "ATM WITHDRAWAL - RHO-BANK #4521 DENVER CO",
+   "amount": -200.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_03",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/03/2025",
+   "description": "ATM WITHDRAWAL - RHO-BANK #8734 AURORA CO",
+   "amount": -150.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_03f_err",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/03/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -1.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_04",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/04/2025",
+   "description": "ATM WITHDRAWAL - RHO-BANK #2156 BOULDER CO",
+   "amount": -100.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_05",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/05/2025",
+   "description": "ATM WITHDRAWAL - CHASE BANK #3892 DENVER CO",
+   "amount": -40.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_05f",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/05/2025",
+   "description": "NON-RHO ATM FEE - 1% (MAX $2.50)",
+   "amount": -0.4,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_06",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/06/2025",
+   "description": "ATM WITHDRAWAL - WELLS FARGO #1247 DENVER CO",
+   "amount": -150.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_06f",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/06/2025",
+   "description": "NON-RHO ATM FEE - 1% (MAX $2.50)",
+   "amount": -1.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_07",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/07/2025",
+   "description": "ATM WITHDRAWAL - BANK OF AMERICA #5621 LAKEWOOD CO",
+   "amount": -250.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_07f",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/07/2025",
+   "description": "NON-RHO ATM FEE - 1% (MAX $2.50)",
+   "amount": -2.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_08",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/08/2025",
+   "description": "ATM WITHDRAWAL - PNC BANK #4521 DENVER CO",
+   "amount": -400.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_08f",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/08/2025",
+   "description": "NON-RHO ATM FEE - 1%",
+   "amount": -4.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_09",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/09/2025",
+   "description": "ATM WITHDRAWAL - MAYBANK KUALA LUMPUR MY",
+   "amount": -100.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_09f",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/09/2025",
+   "description": "FOREIGN ATM FEE - 2%",
+   "amount": -2.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_10",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/10/2025",
+   "description": "ATM WITHDRAWAL - UOB SINGAPORE SG",
+   "amount": -200.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_10f",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/10/2025",
+   "description": "FOREIGN ATM FEE - 2% (MIN $3.00)",
+   "amount": -4.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_11",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/11/2025",
+   "description": "ATM WITHDRAWAL - HSBC HONG KONG HK",
+   "amount": -350.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_11f",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/11/2025",
+   "description": "FOREIGN ATM FEE - 3%",
+   "amount": -10.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_12",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/12/2025",
+   "description": "ATM WITHDRAWAL - TD BANK #6234 DENVER CO",
+   "amount": -180.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_13",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/13/2025",
+   "description": "ATM WITHDRAWAL - CIMB BANK PENANG MY",
+   "amount": -120.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_13f",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/13/2025",
+   "description": "FOREIGN ATM FEE - 2% (MIN $3.00)",
+   "amount": -3.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_14",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/14/2025",
+   "description": "ATM WITHDRAWAL - US BANK #7834 DENVER CO",
+   "amount": -275.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_14f",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/14/2025",
+   "description": "NON-RHO ATM FEE - 1% (MAX $2.50)",
+   "amount": -2.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_15",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/15/2025",
+   "description": "ATM WITHDRAWAL - BARCLAYS BANK LONDON UK",
+   "amount": -450.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_15f",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/15/2025",
+   "description": "FOREIGN ATM FEE - 2% (MIN $3.00)",
+   "amount": -9.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_16",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/16/2025",
+   "description": "ATM WITHDRAWAL - RHO-BANK #9012 DENVER CO",
+   "amount": -300.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_17",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/17/2025",
+   "description": "ATM WITHDRAWAL - CITIBANK #8901 DENVER CO",
+   "amount": -225.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_ar_ev_17f",
+   "account_id": "chk_ar72c5d8e3_4",
+   "date": "11/17/2025",
+   "description": "NON-RHO ATM FEE - 1% (MAX $2.50)",
+   "amount": -2.25,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj01a1b2c3d4",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/01/2025",
+   "description": "ATM WITHDRAWAL - CHASE BANK #4521 LOS ANGELES CA",
+   "amount": -200.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj01a1b2c3d5",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/01/2025",
+   "description": "NON-RHO ATM FEE - 1% (MAX $3.00)",
+   "amount": -2.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_blue_dd01",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/01/2025",
+   "description": "DIRECT DEPOSIT - SAMSUNG ELECTRONICS PAYROLL",
+   "amount": 6500.0,
+   "type": "direct_deposit",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_blue_dcp01",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/02/2025",
+   "description": "DEBIT CARD PURCHASE - TRADER JOE'S #521",
+   "amount": -87.34,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj02e5f6a7b8",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/03/2025",
+   "description": "ATM WITHDRAWAL - BANK OF AMERICA #9876 GLENDALE CA",
+   "amount": -150.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj02e5f6a7b9",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/03/2025",
+   "description": "NON-RHO ATM FEE - 1% (MAX $3.00)",
+   "amount": -1.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_blue_bp01",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/04/2025",
+   "description": "BILL PAY - AT&T WIRELESS",
+   "amount": -142.5,
+   "type": "bill_pay",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj03c9d0e1f2",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/05/2025",
+   "description": "ATM WITHDRAWAL - WELLS FARGO #2341 PASADENA CA",
+   "amount": -300.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj03c9d0e1f3",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/05/2025",
+   "description": "NON-RHO ATM FEE - 1% (MAX $3.00)",
+   "amount": -4.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_blue_dcp02",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/06/2025",
+   "description": "DEBIT CARD PURCHASE - COSTCO WHOLESALE #428",
+   "amount": -234.67,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj04g3h4i5j6",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/07/2025",
+   "description": "ATM WITHDRAWAL - CITIBANK #5678 SANTA MONICA CA",
+   "amount": -100.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj04g3h4i5j7",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/07/2025",
+   "description": "NON-RHO ATM FEE - 1% (MAX $3.00)",
+   "amount": -1.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_blue_ach01",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/08/2025",
+   "description": "ACH TRANSFER OUT - VANGUARD 401K CONTRIB",
+   "amount": -800.0,
+   "type": "ach_transfer_out",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj05k7l8m9n0",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/09/2025",
+   "description": "ATM WITHDRAWAL - SHINHAN BANK SEOUL KR",
+   "amount": -500.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj05k7l8m9n1",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/09/2025",
+   "description": "FOREIGN ATM FEE - 3% (MIN $5.00)",
+   "amount": -20.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_blue_ep01",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/10/2025",
+   "description": "EVERYONEPAY - SENT TO J. PARK",
+   "amount": -150.0,
+   "type": "everyonepay",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj06o1p2q3r4",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/11/2025",
+   "description": "ATM WITHDRAWAL - KB KOOKMIN BANK BUSAN KR",
+   "amount": -250.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj06o1p2q3r5",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/11/2025",
+   "description": "FOREIGN ATM FEE - 3% (MIN $5.00)",
+   "amount": -7.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_blue_dcp03",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/12/2025",
+   "description": "DEBIT CARD PURCHASE - WHOLE FOODS MARKET #1087",
+   "amount": -156.23,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj07s5t6u7v8",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/13/2025",
+   "description": "ATM WITHDRAWAL - RHO-BANK #1234 LOS ANGELES CA",
+   "amount": -400.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj07s5t6u7v9",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/13/2025",
+   "description": "NON-RHO ATM FEE - 1% (MAX $3.00)",
+   "amount": -3.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj08w9x0y1z2",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/15/2025",
+   "description": "ATM WITHDRAWAL - PNC BANK #3456 BURBANK CA",
+   "amount": -175.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj08w9x0y1z3",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/15/2025",
+   "description": "NON-RHO ATM FEE - 1% (MAX $3.00)",
+   "amount": -1.75,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_blue_dd02",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/15/2025",
+   "description": "DIRECT DEPOSIT - SAMSUNG ELECTRONICS PAYROLL",
+   "amount": 6500.0,
+   "type": "direct_deposit",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_blue_bp02",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/16/2025",
+   "description": "BILL PAY - SOUTHERN CALIFORNIA EDISON",
+   "amount": -189.45,
+   "type": "bill_pay",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj09a3b4c5d6",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/17/2025",
+   "description": "ATM WITHDRAWAL - HANA BANK INCHEON KR",
+   "amount": -100.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj09a3b4c5d7",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/17/2025",
+   "description": "FOREIGN ATM FEE - 3% (MIN $5.00)",
+   "amount": -5.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_blue_dcp04",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/18/2025",
+   "description": "DEBIT CARD PURCHASE - AMAZON.COM",
+   "amount": -78.99,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj10e7f8g9h0",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/19/2025",
+   "description": "ATM WITHDRAWAL - US BANK #7890 HOLLYWOOD CA",
+   "amount": -225.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj10e7f8g9h1",
+   "account_id": "chk_kj93a7b2e1_1",
+   "date": "11/19/2025",
+   "description": "NON-RHO ATM FEE - 1% (MAX $3.00)",
+   "amount": -2.25,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj11i1j2k3l4",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/01/2025",
+   "description": "ATM WITHDRAWAL - CHASE BANK #8521 LOS ANGELES CA",
+   "amount": -150.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj11i1j2k3l5",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/01/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -3.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_green_dd01",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/01/2025",
+   "description": "ACH TRANSFER IN - RENTAL INCOME",
+   "amount": 2200.0,
+   "type": "ach_transfer_in",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_green_dcp01",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/02/2025",
+   "description": "DEBIT CARD PURCHASE - H MART #142",
+   "amount": -124.56,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj12m5n6o7p8",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/03/2025",
+   "description": "ATM WITHDRAWAL - BANK OF AMERICA #3254 KOREATOWN CA",
+   "amount": -200.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj12m5n6o7p9",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/03/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -3.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_green_bp01",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/04/2025",
+   "description": "BILL PAY - STATE FARM INSURANCE",
+   "amount": -215.0,
+   "type": "bill_pay",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj13q9r0s1t2",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/05/2025",
+   "description": "ATM WITHDRAWAL - WELLS FARGO #6543 LONG BEACH CA",
+   "amount": -100.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj13q9r0s1t3",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/05/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -3.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_green_md01",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/06/2025",
+   "description": "MOBILE DEPOSIT - CHECK #1847",
+   "amount": 450.0,
+   "type": "mobile_deposit",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj14u3v4w5x6",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/07/2025",
+   "description": "ATM WITHDRAWAL - RHO-BANK #5678 TORRANCE CA",
+   "amount": -300.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj14u3v4w5x7",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/07/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -3.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_green_dcp02",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/08/2025",
+   "description": "DEBIT CARD PURCHASE - KOREAN BBQ HOUSE",
+   "amount": -87.5,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj15y7z8a9b0",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/09/2025",
+   "description": "ATM WITHDRAWAL - WOORI BANK SEOUL KR",
+   "amount": -400.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj15y7z8a9b1",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/09/2025",
+   "description": "FOREIGN ATM FEE - 3% (MIN $5.00)",
+   "amount": -15.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_green_ep01",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/10/2025",
+   "description": "EVERYONEPAY - RECEIVED FROM S. LEE",
+   "amount": 75.0,
+   "type": "everyonepay",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj16c1d2e3f4",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/11/2025",
+   "description": "ATM WITHDRAWAL - CITIBANK #2468 ANAHEIM CA",
+   "amount": -175.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj16c1d2e3f5",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/11/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -3.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_green_dcp03",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/12/2025",
+   "description": "DEBIT CARD PURCHASE - TARGET #1892",
+   "amount": -156.78,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj17g5h6i7j8",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/13/2025",
+   "description": "ATM WITHDRAWAL - NONGHYUP BANK DAEGU KR",
+   "amount": -200.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj17g5h6i7j9",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/13/2025",
+   "description": "FOREIGN ATM FEE - 3% (MIN $5.00)",
+   "amount": -6.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_green_ach01",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/14/2025",
+   "description": "ACH TRANSFER OUT - CREDIT CARD PAYMENT",
+   "amount": -500.0,
+   "type": "ach_transfer_out",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj18k9l0m1n2",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/15/2025",
+   "description": "ATM WITHDRAWAL - PNC BANK #1357 IRVINE CA",
+   "amount": -250.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj18k9l0m1n3",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/15/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -3.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj18k9l0m1n4",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/15/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -3.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_green_dcp04",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/16/2025",
+   "description": "DEBIT CARD PURCHASE - BEST BUY #534",
+   "amount": -249.99,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj19o3p4q5r6",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/17/2025",
+   "description": "ATM WITHDRAWAL - INDUSTRIAL BANK OF KOREA GWANGJU KR",
+   "amount": -150.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj19o3p4q5r7",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/17/2025",
+   "description": "FOREIGN ATM FEE - 3% (MIN $5.00)",
+   "amount": -5.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_green_bp02",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/18/2025",
+   "description": "BILL PAY - LA FITNESS MEMBERSHIP",
+   "amount": -49.99,
+   "type": "bill_pay",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj20s7t8u9v0",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/19/2025",
+   "description": "ATM WITHDRAWAL - US BANK #9753 SANTA ANA CA",
+   "amount": -125.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj20s7t8u9v1",
+   "account_id": "chk_kj93a7b2e1_2",
+   "date": "11/19/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -3.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj21w1x2y3z4",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/01/2025",
+   "description": "ATM WITHDRAWAL - CHASE BANK #7412 BEVERLY HILLS CA",
+   "amount": -40.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_lg_ep01",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/01/2025",
+   "description": "EVERYONEPAY - RECEIVED FROM DAD",
+   "amount": 300.0,
+   "type": "everyonepay",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_lg_dcp01",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/02/2025",
+   "description": "DEBIT CARD PURCHASE - SPOTIFY USA",
+   "amount": -10.99,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj22a5b6c7d8",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/03/2025",
+   "description": "ATM WITHDRAWAL - BANK OF AMERICA #8523 CULVER CITY CA",
+   "amount": -60.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj22a5b6c7d9",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/03/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -1.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_lg_dcp02",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/04/2025",
+   "description": "DEBIT CARD PURCHASE - STARBUCKS #8421",
+   "amount": -8.75,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj23e9f0g1h2",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/05/2025",
+   "description": "ATM WITHDRAWAL - WELLS FARGO #3698 MARINA DEL REY CA",
+   "amount": -50.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_lg_ep02",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/06/2025",
+   "description": "EVERYONEPAY - RECEIVED FROM MOM",
+   "amount": 150.0,
+   "type": "everyonepay",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj24i3j4k5l6",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/07/2025",
+   "description": "ATM WITHDRAWAL - CITIBANK #1472 WEST HOLLYWOOD CA",
+   "amount": -80.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_lg_dcp03",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/08/2025",
+   "description": "DEBIT CARD PURCHASE - UBER EATS",
+   "amount": -32.47,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj25m7n8o9p0",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/09/2025",
+   "description": "ATM WITHDRAWAL - PNC BANK #5896 SHERMAN OAKS CA",
+   "amount": -100.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj25m7n8o9p1",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/09/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -1.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_lg_dcp04",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/10/2025",
+   "description": "DEBIT CARD PURCHASE - NINTENDO ESHOP",
+   "amount": -19.99,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj26q1r2s3t4",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/11/2025",
+   "description": "ATM WITHDRAWAL - US BANK #2587 ENCINO CA",
+   "amount": -75.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj26q1r2s3t5",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/11/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -1.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_lg_md01",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/12/2025",
+   "description": "MOBILE DEPOSIT - BIRTHDAY CHECK",
+   "amount": 100.0,
+   "type": "mobile_deposit",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj27u5v6w7x8",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/13/2025",
+   "description": "ATM WITHDRAWAL - SHINHAN BANK SEOUL KR",
+   "amount": -80.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj27u5v6w7x9",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/13/2025",
+   "description": "FOREIGN ATM FEE - TIER 1 (UP TO $100)",
+   "amount": -2.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_lg_dcp05",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/14/2025",
+   "description": "DEBIT CARD PURCHASE - AMC THEATRES #24",
+   "amount": -18.5,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj28y9z0a1b2",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/15/2025",
+   "description": "ATM WITHDRAWAL - KB KOOKMIN BANK JEJU KR",
+   "amount": -150.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj28y9z0a1b3",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/15/2025",
+   "description": "FOREIGN ATM FEE - TIER 3 (ABOVE $300)",
+   "amount": -5.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_lg_dcp06",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/16/2025",
+   "description": "DEBIT CARD PURCHASE - CHIPOTLE #3521",
+   "amount": -14.25,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj29c3d4e5f6",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/17/2025",
+   "description": "ATM WITHDRAWAL - TD BANK #4521 NORTH HOLLYWOOD CA",
+   "amount": -65.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj_lg_ep03",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/18/2025",
+   "description": "EVERYONEPAY - SENT TO FRIEND",
+   "amount": -25.0,
+   "type": "everyonepay",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj30g7h8i9j0",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/19/2025",
+   "description": "ATM WITHDRAWAL - HANA BANK DAEJEON KR",
+   "amount": -350.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_kj30g7h8i9j1",
+   "account_id": "chk_kj93a7b2e1_3",
+   "date": "11/19/2025",
+   "description": "FOREIGN ATM FEE - TIER 3 (ABOVE $300)",
+   "amount": -5.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_c18fac917b6f",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/01/2025",
+   "description": "DIRECT DEPOSIT - TECHVENTURES INC PAYROLL",
+   "amount": 8500.0,
+   "type": "direct_deposit",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_f4b4ecb1943e",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/02/2025",
+   "description": "ATM WITHDRAWAL - CHASE BANK #2847 CHICAGO IL",
+   "amount": -200.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_dd4815f49448",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/02/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_18a42a71eabd",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/02/2025",
+   "description": "ATM FEE REBATE",
+   "amount": 2.0,
+   "type": "fee_rebate",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_432bb9b37a4c",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/03/2025",
+   "description": "DEBIT CARD PURCHASE - WHOLE FOODS MARKET #1042",
+   "amount": -127.43,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_541a83304a01",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/04/2025",
+   "description": "ACH TRANSFER IN - SCHWAB BROKERAGE",
+   "amount": 2500.0,
+   "type": "ach_transfer_in",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_2c2719d7bf3e",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/05/2025",
+   "description": "ATM WITHDRAWAL - BANK OF AMERICA #1234 EVANSTON IL",
+   "amount": -300.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_e16a07ebc43d",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/05/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_fda0d9f46fe5",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/05/2025",
+   "description": "ATM FEE REBATE",
+   "amount": 2.0,
+   "type": "fee_rebate",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_4c72196a70f3",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/06/2025",
+   "description": "BILL PAY - COMCAST XFINITY",
+   "amount": -189.99,
+   "type": "bill_pay",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_5f9681a2ae05",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/08/2025",
+   "description": "ATM WITHDRAWAL - BARCLAYS BANK LONDON UK",
+   "amount": -400.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_344585b826eb",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/08/2025",
+   "description": "FOREIGN ATM FEE - 2% OF WITHDRAWAL (MIN $3.00)",
+   "amount": -8.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_e759c69db5f4",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/09/2025",
+   "description": "EVERYONEPAY - SENT TO M. CHEN",
+   "amount": -350.0,
+   "type": "everyonepay",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_7979e246dfcf",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/10/2025",
+   "description": "ATM WITHDRAWAL - WELLS FARGO #5678 CHICAGO IL",
+   "amount": -500.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_6d6d0e9deaa9",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/10/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_acd5b99c8b57",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/10/2025",
+   "description": "ATM FEE REBATE",
+   "amount": 2.0,
+   "type": "fee_rebate",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_7cf238b2c928",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/11/2025",
+   "description": "WIRE TRANSFER OUT - INTL CONSULTING FEE",
+   "amount": -1500.0,
+   "type": "wire_transfer_out",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_f6f071f9a39a",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/12/2025",
+   "description": "ATM WITHDRAWAL - MIZUHO BANK TOKYO JP",
+   "amount": -200.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_6a3453e0afd9",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/12/2025",
+   "description": "FOREIGN ATM FEE - TIER 2 ($101-$300)",
+   "amount": -3.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_b595c8f08e3d",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/13/2025",
+   "description": "MOBILE DEPOSIT - CHECK #4521",
+   "amount": 750.0,
+   "type": "mobile_deposit",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_44579729e7c3",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/14/2025",
+   "description": "ATM WITHDRAWAL - CITIBANK #9012 SKOKIE IL",
+   "amount": -100.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_63306834d5ba",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/14/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_cbed5c5139e2",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/15/2025",
+   "description": "DIRECT DEPOSIT - TECHVENTURES INC PAYROLL",
+   "amount": 8500.0,
+   "type": "direct_deposit",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_61e824535cc7",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/16/2025",
+   "description": "ATM WITHDRAWAL - BANAMEX MEXICO CITY MX",
+   "amount": -50.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_4d7480027347",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/17/2025",
+   "description": "DEBIT CARD PURCHASE - AMAZON.COM",
+   "amount": -234.87,
+   "type": "debit_card_purchase",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_e7dcfcd184b1",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/18/2025",
+   "description": "ATM WITHDRAWAL - PNC BANK #3456 CHICAGO IL",
+   "amount": -250.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_792278eaa43c",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/18/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.0,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_9b966efd5787",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/18/2025",
+   "description": "ATM FEE REBATE",
+   "amount": 2.0,
+   "type": "fee_rebate",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_c22304f9bd94",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/19/2025",
+   "description": "ACH TRANSFER OUT - FIDELITY 401K CONTRIB",
+   "amount": -1200.0,
+   "type": "ach_transfer_out",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_14c23b5b8606",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/20/2025",
+   "description": "ATM WITHDRAWAL - US BANK #7890 OAK PARK IL",
+   "amount": -400.0,
+   "type": "atm_withdrawal",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_fcd7ef3a24ed",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/20/2025",
+   "description": "NON-RHO ATM FEE",
+   "amount": -2.5,
+   "type": "atm_fee",
+   "status": "posted"
+  },
+  {
+   "transaction_id": "btxn_28f01ff82384",
+   "account_id": "chk_lj82d4f1a9",
+   "date": "11/20/2025",
+   "description": "ATM FEE REBATE",
+   "amount": 2.0,
+   "type": "fee_rebate",
+   "status": "posted"
+  }
+ ]
+}

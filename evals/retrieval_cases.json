@@ -1,0 +1,329 @@
+[
+ {
+  "question": "Someone took my wallet with my debit card, what do you do with my other cards?",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_030"
+  ]
+ },
+ {
+  "question": "I can't find my card but it may be at home. Can you block it for a while?",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_026"
+  ]
+ },
+ {
+  "question": "How fast can I get a new debit card and what does shipping cost?",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_029",
+   "doc_bank_accounts_bank_accounts_(general)_023"
+  ]
+ },
+ {
+  "question": "Can I get a debit card for my savings account?",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_023"
+  ]
+ },
+ {
+  "question": "Can I cancel a debit card that I received last week?",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_025"
+  ]
+ },
+ {
+  "question": "How many replacement cards may I order in one year?",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_029"
+  ]
+ },
+ {
+  "question": "I see a payment I never made. How much money can I lose?",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_037",
+   "doc_bank_accounts_bank_accounts_(general)_036",
+   "doc_bank_accounts_bank_accounts_(general)_031"
+  ]
+ },
+ {
+  "question": "Do I get my money back while you investigate my debit card complaint?",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_032",
+   "doc_bank_accounts_bank_accounts_(general)_037"
+  ]
+ },
+ {
+  "question": "The cash machine gave me less money than I asked for",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_033",
+   "doc_bank_accounts_bank_accounts_(general)_031"
+  ]
+ },
+ {
+  "question": "I cancelled my gym but they keep taking money from my card",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_034",
+   "doc_bank_accounts_bank_accounts_(general)_031"
+  ]
+ },
+ {
+  "question": "I forgot the PIN of my bank card",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_027"
+  ]
+ },
+ {
+  "question": "I was charged a wrong fee, can you give it back?",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_017"
+  ]
+ },
+ {
+  "question": "How do I move money from checking to savings?",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_022",
+   "doc_bank_accounts_bank_accounts_(general)_010"
+  ]
+ },
+ {
+  "question": "I need to spend more than my daily card limit this weekend",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_040"
+  ]
+ },
+ {
+  "question": "What do I need to do before I close my account?",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_020",
+   "doc_bank_accounts_bank_accounts_(general)_005",
+   "doc_bank_accounts_bank_accounts_(general)_006"
+  ]
+ },
+ {
+  "question": "How do I put a paper check into my account?",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_011"
+  ]
+ },
+ {
+  "question": "My new debit card arrived, how do I start using it?",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_024"
+  ]
+ },
+ {
+  "question": "Is there a reward if my friend opens a checking account?",
+  "relevant": [
+   "doc_bank_accounts_bank_accounts_(general)_047",
+   "doc_bank_accounts_bank_accounts_(general)_048"
+  ]
+ },
+ {
+  "question": "What does the Blue Account cost each month?",
+  "relevant": [
+   "doc_checking_accounts_blue_account_001",
+   "doc_checking_accounts_blue_account_003"
+  ]
+ },
+ {
+  "question": "Fee for using another bank's ATM with a Green checking account",
+  "relevant": [
+   "doc_checking_accounts_green_account_(checking)_001",
+   "doc_checking_accounts_green_account_(checking)_002",
+   "doc_checking_accounts_green_account_(checking)_010"
+  ]
+ },
+ {
+  "question": "What do I pay to withdraw cash in Japan with my Green checking account?",
+  "relevant": [
+   "doc_checking_accounts_green_account_(checking)_012"
+  ]
+ },
+ {
+  "question": "Why was my shop payment refused on my Green checking account?",
+  "relevant": [
+   "doc_checking_accounts_green_account_(checking)_006",
+   "doc_checking_accounts_green_account_(checking)_007",
+   "doc_checking_accounts_green_account_(checking)_008"
+  ]
+ },
+ {
+  "question": "How old must my child be for a teen account?",
+  "relevant": [
+   "doc_checking_accounts_light_green_account_002",
+   "doc_checking_accounts_light_green_account_003"
+  ]
+ },
+ {
+  "question": "What happens to a teen account when the owner gets too old for it?",
+  "relevant": [
+   "doc_checking_accounts_light_green_account_008"
+  ]
+ },
+ {
+  "question": "My salary has not arrived yet",
+  "relevant": [
+   "doc_checking_accounts_checking_accounts_(general)_005",
+   "doc_checking_accounts_checking_accounts_(general)_007",
+   "doc_checking_accounts_checking_accounts_(general)_008",
+   "doc_checking_accounts_checking_accounts_(general)_009"
+  ]
+ },
+ {
+  "question": "Why is money on hold after I paid at a hotel?",
+  "relevant": [
+   "doc_checking_accounts_checking_accounts_(general)_004"
+  ]
+ },
+ {
+  "question": "How many ATM fees do you pay back with the Bluest Account?",
+  "relevant": [
+   "doc_checking_accounts_bluest_account_007",
+   "doc_checking_accounts_bluest_account_001"
+  ]
+ },
+ {
+  "question": "Which account pays for airport lounges?",
+  "relevant": [
+   "doc_checking_accounts_purple_account_008",
+   "doc_checking_accounts_purple_account_001",
+   "doc_checking_accounts_purple_account_011"
+  ]
+ },
+ {
+  "question": "I lost my card abroad and have a Purple Account",
+  "relevant": [
+   "doc_checking_accounts_purple_account_007"
+  ]
+ },
+ {
+  "question": "What proof do students have to send?",
+  "relevant": [
+   "doc_checking_accounts_dark_green_account_003",
+   "doc_checking_accounts_dark_green_account_008"
+  ]
+ },
+ {
+  "question": "Can my parents of 70 get free paper checks?",
+  "relevant": [
+   "doc_checking_accounts_gold_years_account_003",
+   "doc_checking_accounts_gold_years_account_001",
+   "doc_checking_accounts_gold_years_account_009"
+  ]
+ },
+ {
+  "question": "How do I avoid paying for going below zero on my Blue Account?",
+  "relevant": [
+   "doc_checking_accounts_blue_account_004",
+   "doc_checking_accounts_blue_account_005",
+   "doc_checking_accounts_blue_account_006",
+   "doc_checking_accounts_blue_account_007",
+   "doc_checking_accounts_blue_account_008",
+   "doc_checking_accounts_blue_account_009"
+  ]
+ },
+ {
+  "question": "Does the bank plant trees?",
+  "relevant": [
+   "doc_checking_accounts_evergreen_account_001",
+   "doc_checking_accounts_evergreen_account_003",
+   "doc_checking_accounts_evergreen_account_004",
+   "doc_checking_accounts_evergreen_account_007"
+  ]
+ },
+ {
+  "question": "How do I raise the limit of my credit card?",
+  "relevant": [
+   "doc_credit_cards_credit_card_account_logistics_004",
+   "doc_credit_cards_credit_card_account_logistics_005"
+  ]
+ },
+ {
+  "question": "What does it cost to replace a credit card?",
+  "relevant": [
+   "doc_credit_cards_credit_card_replacements_001",
+   "doc_credit_cards_credit_card_replacements_002"
+  ]
+ },
+ {
+  "question": "I want to stop my credit card for good",
+  "relevant": [
+   "doc_credit_cards_credit_card_account_logistics_001",
+   "doc_credit_cards_credit_card_account_logistics_002",
+   "doc_credit_cards_credit_card_account_logistics_003"
+  ]
+ },
+ {
+  "question": "I think I earned too few points on a purchase",
+  "relevant": [
+   "doc_credit_cards_credit_cards_(general)_021",
+   "doc_credit_cards_credit_cards_(general)_003"
+  ]
+ },
+ {
+  "question": "Which card has no extra cost for payments in other countries?",
+  "relevant": [
+   "doc_credit_cards_gold_rewards_card_004",
+   "doc_credit_cards_diamond_elite_card_008",
+   "doc_checking_accounts_purple_account_003"
+  ]
+ },
+ {
+  "question": "How do I make a claim when my trip was cancelled and I have the Silver card?",
+  "relevant": [
+   "doc_credit_cards_silver_rewards_card_006"
+  ]
+ },
+ {
+  "question": "What is the most I can send to a friend in one day?",
+  "relevant": [
+   "doc_everyone_pay_everyone_pay_005",
+   "doc_everyone_pay_sending_limits_001",
+   "doc_everyone_pay_sending_limits_002",
+   "doc_everyone_pay_sending_limits_004",
+   "doc_everyone_pay_sending_limits_006",
+   "doc_everyone_pay_sending_limits_007"
+  ]
+ },
+ {
+  "question": "I sent money to the wrong person with Everyone Pay",
+  "relevant": [
+   "doc_everyone_pay_everyone_pay_007",
+   "doc_everyone_pay_everyone_pay_014",
+   "doc_everyone_pay_everyone_pay_015"
+  ]
+ },
+ {
+  "question": "Someone keeps asking me for money in the app, how do I stop them?",
+  "relevant": [
+   "doc_everyone_pay_everyone_pay_009",
+   "doc_everyone_pay_user_blocking_001",
+   "doc_everyone_pay_user_blocking_002",
+   "doc_everyone_pay_user_blocking_006"
+  ]
+ },
+ {
+  "question": "How do I divide a dinner bill with friends?",
+  "relevant": [
+   "doc_everyone_pay_split-the-bill_001",
+   "doc_everyone_pay_split-the-bill_002",
+   "doc_everyone_pay_split-the-bill_004"
+  ]
+ },
+ {
+  "question": "My QR code does not work",
+  "relevant": [
+   "doc_everyone_pay_qr_transfers_001",
+   "doc_everyone_pay_qr_transfers_004",
+   "doc_everyone_pay_qr_transfers_005",
+   "doc_everyone_pay_qr_transfers_006"
+  ]
+ },
+ {
+  "question": "Stop paying my rent automatically every month",
+  "relevant": [
+   "doc_everyone_pay_scheduled_payments_001",
+   "doc_everyone_pay_scheduled_payments_003",
+   "doc_everyone_pay_scheduled_payments_008"
+  ]
+ }
+]
