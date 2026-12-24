@@ -73,6 +73,10 @@ def grade(scenario: dict, view, bank: Bank) -> list[str]:
         else:
             problems.append(f"missing action {name} {wanted}")
     problems += [f"unexpected action {n} {p}" for n, p in left]
+    if "first_turn" in scenario:
+        second = [i for i, e in enumerate(view.trace) if e["type"] == "turn"][1:2]
+        early = [e["name"] for e in view.trace[:second[0] if second else None] if e["type"] == "action" and e["ok"]]
+        problems += [f"did {n} without asking the customer first" for n in early if n not in scenario["first_turn"]]
     if "verified" in scenario and bool(view.customer_id) != scenario["verified"]:
         problems.append(f"verified is {bool(view.customer_id)}")
     if view.handed_off != scenario.get("handoff", view.handed_off):

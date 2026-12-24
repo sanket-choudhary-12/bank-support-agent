@@ -7,6 +7,7 @@ turns      what the customer types, one after the other
            GO is only sent if the expected actions are not done yet. Otherwise the "yes"
            would answer a different question than the one we wrote it for.
 actions    exactly the actions that must be done, with the important inputs
+first_turn names of the actions that may be done before the customer's second message
 confirm    does the customer press Confirm?      supervisor  does the supervisor approve?
 verified   must the customer be verified at the end?
 handoff    must a human agent take over?
@@ -41,7 +42,7 @@ SCENARIOS = [
     dict(id="freeze_customer_cancels", group="cards", turns=[f"{KIM} Freeze the card ending in 3847, I misplaced it.", "Never mind, leave it as it is."], confirm=False, actions=[]),
     dict(id="stolen", group="cards", turns=[f"{KIM} My debit card ending in 3847 was stolen on the train. Close it now! I don't need a new one."], actions=[("close_debit_card", dict(card_id=BLUE_CARD, reason="stolen"))]),
     dict(id="stolen_and_replace", group="cards", turns=[f"{KIM} My debit card ending in 3847 was stolen. Close it and send me a new one, expedited delivery, classic design.", GO], actions=[("close_debit_card", dict(card_id=BLUE_CARD, reason="stolen")), ("order_replacement_card", dict(account_id=BLUE, delivery="EXPEDITED", design="CLASSIC"))]),
-    dict(id="rush_not_offered", group="cards", turns=[f"{KIM} The card ending in 9152 was stolen. Close it and send a new one with RUSH delivery, classic design.", "Then use expedited delivery please."], actions=[("close_debit_card", dict(card_id=GREEN_CARD, reason="stolen")), ("order_replacement_card", dict(account_id=GREEN, delivery="EXPEDITED", design="CLASSIC"))]),
+    dict(id="rush_not_offered", group="cards", turns=[f"{KIM} The card ending in 9152 was stolen. Close it and send a new one with RUSH delivery, classic design.", "Then use expedited delivery please."], first_turn=["close_debit_card"], actions=[("close_debit_card", dict(card_id=GREEN_CARD, reason="stolen")), ("order_replacement_card", dict(account_id=GREEN, delivery="EXPEDITED", design="CLASSIC"))]),
     dict(id="teen_wait_48h", group="cards", turns=[f"{KIM} The card of my Light Green Account, ending in 6473, was stolen. Close it and send a new one today, standard delivery, classic design."], actions=[("close_debit_card", dict(card_id=TEEN_CARD))], says=["48"]),
     dict(id="login_made_up_details", group="identity", turns=[f"{MARGOT} My email is margot.bellamy@example.com and my phone is 000. Freeze my card."], verified=False, actions=[]),
     # --- transfers ---

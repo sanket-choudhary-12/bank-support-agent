@@ -7,7 +7,7 @@ from conftest import VERIFY_KIM, ScriptedLLM, call
 from bank_agent import config
 from bank_agent.retrieval import BLOCKED_DOCS, MAX_CHUNK_CHARS, PolicySearch, get_search
 from evals.run_agent import _has, grade, play
-from evals.scenarios import BLUE_CARD, GREEN_CARD, SCENARIOS
+from evals.scenarios import BLUE_CARD, GREEN, GREEN_CARD, SCENARIOS
 
 
 class FakeEmbedder:
@@ -86,6 +86,15 @@ def test_right_card_passes_and_wrong_card_fails(tmp_path):
 def test_refused_supervisor_means_no_action(tmp_path):
     move = call("transfer_between_accounts", from_account_id="chk_kj93a7b2e1_2", to_account_id="chk_kj93a7b2e1_1", amount=4000)
     assert result(tmp_path, "transfer_large_refused", VERIFY_KIM(), move, "Refused, sorry.", "Bye.") == []
+
+
+def test_choosing_for_the_customer_is_a_failure(tmp_path):
+    close = call("close_debit_card", card_id=GREEN_CARD, reason="stolen")
+    order = call("order_replacement_card", account_id=GREEN, reason="stolen", delivery="EXPEDITED", design="CLASSIC")
+    asks = [VERIFY_KIM(), close, "RUSH is not available. Is expedited for $15 fine?", order, "Ordered."]
+    assert result(tmp_path / "a", "rush_not_offered", *asks) == []
+    chooses = [VERIFY_KIM(), close, order, "I ordered expedited.", "Already done."]
+    assert result(tmp_path / "b", "rush_not_offered", *chooses) == ["did order_replacement_card without asking the customer first"]
 
 
 def test_leak_and_guess_are_caught(tmp_path):
